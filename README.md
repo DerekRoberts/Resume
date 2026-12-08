@@ -1,11 +1,10 @@
 # Derek Roberts
-**DevOps Specialist**
 
 [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
 
 ## Summary
 
-Autonomous DevOps Specialist role with broad scope, defined by organizational need rather than a fixed job description — trusted to prioritize platform work, sole-developer app work, and unowned repos, as long as core services stay up.
+Autonomous specialist role with broad scope, defined by organizational need rather than a fixed job description — trusted to prioritize platform work, sole-developer app work, and unowned repos, as long as core services stay up.
 
 ## Experience
 
@@ -16,16 +15,16 @@ Collaborative design, development and automation for Forestry Digital Services. 
 
 **DevOps / Platform**
 
-* Built and maintain the shared GitHub Actions platform used across the BC government: [bcgov/actions](https://github.com/bcgov/actions) (12 actions, v0.17.0) and [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift) (9 actions, v0.12.0) — 21 actions, 33 releases, used by 220+ repositories, with 102 repositories on Renovate via [bcgov/renovate-config](https://github.com/bcgov/renovate-config)
+* Built and maintain the shared GitHub Actions platform used across the BC government: [bcgov/actions](https://github.com/bcgov/actions) and [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift) — 20+ actions, [30+ releases](https://github.com/bcgov/actions/releases) ([actions-openshift releases](https://github.com/bcgov/actions-openshift/releases)). The builder action alone is used by 220+ repositories ([current version](https://github.com/bcgov/actions/network/dependents?package_id=UGFja2FnZS03MTU0NjY5MTc5) and [legacy version](https://github.com/bcgov/action-builder-ghcr/network/dependents)), with 100+ repositories on Renovate via [bcgov/renovate-config](https://github.com/bcgov/renovate-config)
 * Maintainer of the [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift) starter template, the standard starting point for OpenShift applications
 * Lead development of tools to deploy open source projects with pull request (PR)-based pipelines and sandboxed development environments, including code analysis/coverage, security, unit testing, image promotion and dependency updating
 * Releases are canary-tested on a dedicated group of repositories before wide rollout
 * Ran a ministry-leading pull request-based pipeline, used in many government-promotional talks
-* GitHub activity in the last year: 8,153 contributions, 2,654 commits and 2,675 pull requests across 118 repositories
+* [GitHub activity](https://github.com/derekroberts) in the last year: 8,000+ contributions, 2,600+ commits and 2,600+ pull requests across 100+ repositories
 
 **Full-Stack Development**
 
-* Sole primary developer on 11 forestry applications — signature-verifier, nr-epd-organics-info, nr-fom, nr-forest-client-commons, nr-hydrometric-rating-curve, nr-metabase, nr-mof-db, nr-old-growth, nr-oracle-service, nr-seedtransfer-map and pubcode — handling nr-fom end-to-end
+* Sole primary developer on 11 forestry applications — [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [nr-fom](https://github.com/bcgov/nr-fom), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve), [nr-metabase](https://github.com/bcgov/nr-metabase), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db), [nr-old-growth](https://github.com/bcgov/nr-old-growth), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) and [pubcode](https://github.com/bcgov/pubcode) — handling nr-fom end-to-end
 * Developed secure and extensible microsystem architectures: APIs, frontends, backends, databases
 * Slashed initial application deployment time from several weeks to under an hour
 * Greatly reduced frequency and scope of errors with automated, consistent and repeatable deployments
@@ -108,7 +107,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 ### Vexilon
 **Creator** | *2025 – Present*
 
-Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (722 commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. In small-scale informal use by stewards.
+Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (700+ commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. In small-scale informal use by stewards.
 
 * [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
 
