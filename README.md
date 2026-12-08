@@ -56,6 +56,7 @@ Designed and deployed a growing privacy-critical, multi-vendor, analytic network
 
 * Cut MapReduce query authoring time by 90% and database calls by 75%
 * Expanded the number of supported query types and quadrupled (4x) collected data
+* Built cloud and clinic-based solutions representing 35% of BC primary-care market
 * Recovered all data and ensured minimal downtime in actual disaster recovery
 * Reduced the cost of endpoint hardware 80% and distribution 90%
 
@@ -63,6 +64,7 @@ Designed and deployed a growing privacy-critical, multi-vendor, analytic network
 **Technical Lead / Packager (via Quartech Systems, Ltd.)** | *Sep 2013 – Oct 2014*
 
 * Took over behind-schedule Windows 7 refresh project to finish early and under budget
+* Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments
 * Discovered and reported a record-leaking flaw in a multi-ministry system; 6-million+ documents
 
 #### Mitochondrion Group
@@ -74,6 +76,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 **Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
 
 * Packaged and remediated 24 line-of-business applications; saved $240,000 vs outsourcing.
+* Packages distributed to over 30,000 workstations
 
 #### Various
 **Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
@@ -98,7 +101,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 ## Skills
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
-* **Platforms and tools:** OpenShift/Kubernetes, Docker, GitHub Actions, Git, Linux, AWS, Azure, Terraform
+* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, AWS, Azure, Terraform
 
 ## Projects
 
