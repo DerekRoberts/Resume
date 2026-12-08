@@ -88,6 +88,15 @@ Architected and deployed systems, website and infrastructure for a startup medic
 
 ---
 
+## Projects
+
+### Vexilon
+**Creator** | *2025 – Present*
+
+Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (700+ commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. In small-scale informal use by stewards.
+
+* [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
+
 ## Education
 
 ### University of Victoria | *2013*
@@ -97,15 +106,6 @@ Architected and deployed systems, website and infrastructure for a startup medic
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, AWS, Azure, Terraform
-
-## Projects
-
-### Vexilon
-**Creator** | *2025 – Present*
-
-Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (700+ commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. In small-scale informal use by stewards.
-
-* [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
 
 ## Certifications
 
