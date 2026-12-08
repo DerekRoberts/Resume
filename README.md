@@ -41,6 +41,13 @@ Collaborative design, development and automation for Forestry Digital Services. 
 
 ---
 
+### BC General Employees' Union (BCGEU)
+**Shop Steward** | *Dec 2025 – Present*
+
+Represent and advise members on collective agreement rights, benefits, and workplace issues. Built Vexilon, a retrieval-augmented tool that helps stewards find answers in agreements, statutes, and steward resources.
+
+---
+
 ### MinionTech, Inc.
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
 
