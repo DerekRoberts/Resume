@@ -44,7 +44,13 @@ Collaborative design, development and automation for Forestry Digital Services. 
 ### BC General Employees' Union (BCGEU)
 **Shop Steward** | *Dec 2025 – Present*
 
-Represent and advise members on collective agreement rights, benefits, and workplace issues. Built Vexilon, a retrieval-augmented tool that helps stewards find answers in agreements, statutes, and steward resources.
+Represent and advise members on collective agreement rights, benefits, and workplace issues.
+
+**Vexilon**
+
+Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (700+ commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. Actively shared with other stewards.
+
+* [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
 
 ---
 
@@ -94,15 +100,6 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * Restored $15,000 in hardware and raised over $2000 in annual United Way fundraisers
 
 ---
-
-## Projects
-
-### Vexilon
-**Creator** | *2025 – Present*
-
-Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (700+ commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. In small-scale informal use by stewards.
-
-* [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
 
 ## Education
 
