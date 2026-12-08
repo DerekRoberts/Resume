@@ -1,4 +1,11 @@
-# Resume
+# Derek Roberts
+**DevOps Specialist**
+
+Victoria, BC | Derek.Roberts@gmail.com | 250-508-9422 | [github.com/derekroberts](https://github.com/derekroberts)
+
+## Summary
+
+Autonomous DevOps Specialist role with broad scope, defined by organizational need rather than a fixed job description — trusted to prioritize platform work, sole-developer app work, and unowned repos, as long as core services stay up.
 
 ## Experience
 
@@ -7,90 +14,69 @@
 
 Collaborative design, development and automation for Forestry Digital Services. Continuous integration and delivery (CI/CD) with GitHub Actions, backed by Red Hat OpenShift, an enterprise-level Kubernetes container platform. Extending to Amazon Web Services (AWS) and Microsoft Azure.
 
-Lead development of tools to deploy open source projects with pull request (PR)-based pipelines and sandboxed development environments. Includes code analysis/coverage, security, unit testing, image promotion and dependency updating. Provide an API-based, microservice architecture and support with custom GitHub Actions.
+**DevOps / Platform**
 
+* Built and maintain the shared GitHub Actions platform used across the BC government: [bcgov/actions](https://github.com/bcgov/actions) (12 actions, v0.17.0) and [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift) (9 actions, v0.12.0) — 21 actions, 33 releases, used by 220+ repositories, with 102 repositories on Renovate via [bcgov/renovate-config](https://github.com/bcgov/renovate-config)
+* Maintainer of the [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift) starter template, the standard starting point for OpenShift applications
+* Lead development of tools to deploy open source projects with pull request (PR)-based pipelines and sandboxed development environments, including code analysis/coverage, security, unit testing, image promotion and dependency updating
+* Releases are canary-tested on a dedicated group of repositories before wide rollout
+* Ran a ministry-leading pull request-based pipeline, used in many government-promotional talks
+* GitHub activity in the last year: 8,153 contributions, 2,654 commits and 2,675 pull requests across 118 repositories
+
+**Full-Stack Development**
+
+* Sole primary developer on 11 forestry applications — signature-verifier, nr-epd-organics-info, nr-fom, nr-forest-client-commons, nr-hydrometric-rating-curve, nr-metabase, nr-mof-db, nr-old-growth, nr-oracle-service, nr-seedtransfer-map and pubcode — handling nr-fom end-to-end
+* Developed secure and extensible microsystem architectures: APIs, frontends, backends, databases
+* Slashed initial application deployment time from several weeks to under an hour
 * Greatly reduced frequency and scope of errors with automated, consistent and repeatable deployments
-* Ran ministry-leading pull request-based pipeline, used in many government-promotional talks
 * Tightened security with penetration testing, static analysis, code coverage and dependency analysis
 * Decreased vectors for attack by transitioning from internal to external services and system hardening
 * Limited potential severity of breaches by employing service accounts, limiting scope by task
-* Developed secure and extensible microsystem architectures; APIs, frontends, backends, databases
 * Addressed the shortage of DevOps Specialists by creating tooling to administer multiple projects
-* Slashed initial application deployment time from several weeks to under an hour
 * Recognized with November 2023 NRIDS Spotlight Award
-* Contributed to 100+ repositories, with 50+ as devops lead
 
-**As Project Lead:**
-* [GitHub Project Automator](https://github.com/bcgov/action-gh-project-automator)
-* [Renovate Config](https://github.com/bcgov/renovate-config)
-* [*QuickStart for OpenShift*](https://github.com/bcgov/quickstart-openshift)
+**Automations and Tooling**
 
-**As Project Lead (Actions):**
-* [*Add to Pull Request Descriptions*](https://github.com/bcgov-nr/action-pr-description-add)
-* [*Conditional Container Builder with Fallback, Attestations and SBOMs*](https://github.com/bcgov-nr/action-builder-ghcr)
-* [Diff File Changes with Triggers](https://github.com/bcgov/action-diff-triggers)
-* [Get PR Number for Merges and Queues](https://github.com/bcgov/action-get-pr)
-* [OpenShift CLI Login and Runner](https://github.com/bcgov/action-oc-runner)
-* [*OpenShift Deployer with Route Verification or Penetration Testing*](https://github.com/bcgov-nr/action-deployer-openshift)
-* [*Unit Test (Java), Coverage and Analysis with SonarCloud*](https://github.com/bcgov-nr/action-test-and-analyse-java)
-* [*Unit Test (Node.js), Coverage and Analysis with SonarCloud*](https://github.com/bcgov-nr/action-test-and-analyse)
+* Project lead for [GitHub Project Automator](https://github.com/bcgov/project-automator), [Renovate Config](https://github.com/bcgov/renovate-config) and [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)
+* Provide an API-based, microservice architecture and support with custom GitHub Actions
 
-**As DevOps Lead:**
-* [FDS Python ETL](https://github.com/bcgov/nr-fds-pyetl)
-* [Forests Access Management](https://github.com/bcgov/nr-forests-access-management)
-* [*Forestry Client*](https://github.com/bcgov/nr-forest-client)
-* [*Forestry Operations Map*](https://github.com/bcgov/nr-fom)
-* [Groundwater Wells and Aquifers](https://github.com/bcgov/nr-gwells)
-* [Harvest Residue System Waste](https://github.com/bcgov/nr-waste-plus)
-* [Old Growth](https://github.com/bcgov/nr-old-growth)
-* [Oracle Service](https://github.com/bcgov/nr-oracle-service)
-* [QuickStart for AWS (Serverless)](https://github.com/bcgov/quickstart-aws-nosql)
-* [QuickStart for AWS (SQL)](https://github.com/bcgov/quickstart-aws-sql)
-* [QuickStart for Azure](https://github.com/bcgov/quickstart-azure-containers)
-* [Results Exam](https://github.com/bcgov/nr-results-exam)
-* [SILVA](https://github.com/bcgov/nr-silva/)
-* [SPAR](https://github.com/bcgov/nr-spar)
-* [Wildfire Predictive Services](https://github.com/bcgov/wps)
+**Documentation and Support**
 
-**As Subject Matter Expert:**
-* [The Equity Maturity Model](https://github.com/Equitizers/Equity-Model)
-
-**Technologies Include:**
-OpenShift/Kubernetes, Linux, Bash, Docker, Node.js JavaScript/TypeScript, AWS, GitHub Actions and Git
+* Subject matter expert for [The Equity Maturity Model](https://github.com/Equitizers/Equity-Model)
 
 ---
 
 ### MinionTech, Inc.
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
 
-#### Projects:
+#### Health Data Coalition / Physicians Data Collaborative
+**DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
-**Health Data Coalition / Physicians Data Collaborative** | *Oct 2014 – Apr 2018*<br>
-*DevOps / Systems Analyst*<br>
-Designed and deployed a growing privacy-critical, multi-vendor, analytic network servicing 75 doctors and 225,000 patients. Led containerization, automation and [recovery](https://github.com/DerekRoberts/collector) for [server](https://github.com/DerekRoberts/composer), [endpoint](https://github.com/DerekRoberts/endpoint) and [development](https://github.com/DerekRoberts/collector) stacks. Overhauled [MapReduce](https://github.com/derekroberts/queries) API, introducing retroactive (point-in-time) querying. Author of the [Analytic Bridge](https://github.com/DerekRoberts/analyticBridge); completing parallel/in-place transition between legacy and [next-gen](https://github.com/hdcbc) data analytics tools.
+Designed and deployed a growing privacy-critical, multi-vendor, analytic network servicing 75 doctors and 225,000 patients. Led containerization, automation and recovery for server, endpoint and development stacks. Overhauled MapReduce API, introducing retroactive (point-in-time) querying. Author of the Analytic Bridge; completing parallel/in-place transition between legacy and next-gen data analytics tools.
 
 * Cut MapReduce query authoring time by 90% and database calls by 75%
 * Expanded the number of supported query types and quadrupled (4x) collected data
 * Recovered all data and ensured minimal downtime in actual disaster recovery
 * Reduced the cost of endpoint hardware 80% and distribution 90%
 
-**BC Ministry of Social Development and Poverty Reduction** | *Sep 2013 – Oct 2014*<br>
-*Technical Lead / Packager (via Quartech Systems, Ltd.)*
+#### BC Ministry of Social Development and Poverty Reduction
+**Technical Lead / Packager (via Quartech Systems, Ltd.)** | *Sep 2013 – Oct 2014*
 
 * Took over behind-schedule Windows 7 refresh project to finish early and under budget
 * Discovered and reported a record-leaking flaw in a multi-ministry system; 6-million+ documents
 
-**Mitochondrion Group** | *Apr 2011 – June 2011, May 2014 – Oct 2014*<br>
-*Systems Analyst / Webmaster*<br>
+#### Mitochondrion Group
+**Systems Analyst / Webmaster** | *Apr 2011 – June 2011, May 2014 – Oct 2014*
+
 Architected and deployed systems, website and infrastructure for a startup medical advertising agency.
 
-**Various** | *Apr 2008 – Oct 2014*<br>
-*Technical Support Analyst / Webmaster*
-
-**BC Ministry of Children and Family Development** | *Sep 2008 – Aug 2009*<br>
-*Packager (via TP Systems)*
+#### BC Ministry of Children and Family Development
+**Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
 
 * Packaged and remediated 24 line-of-business applications; saved $240,000 vs outsourcing.
+
+#### Various
+**Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
 
 ---
 
@@ -108,6 +94,20 @@ Architected and deployed systems, website and infrastructure for a startup medic
 
 ### University of Victoria | *2013*
 **Bachelor of Science in Mathematics and Computer Science**
+
+## Skills
+
+* **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
+* **Platforms and tools:** OpenShift/Kubernetes, Docker, GitHub Actions, Git, Linux, AWS, Azure, Terraform
+
+## Projects
+
+### Vexilon
+**Creator** | *2025 – Present*
+
+Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (722 commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. In small-scale informal use by stewards.
+
+* [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
 
 ## Certifications
 
