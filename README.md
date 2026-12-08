@@ -116,5 +116,6 @@ Independent community project: a Chainlit web app that helps BCGEU stewards find
 
 * **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
 * **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (2022)
+* **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
 * **HashiCorp Certified: Terraform Associate** — HashiCorp (2021)
 * **AWS Certified Cloud Practitioner** — Amazon Web Services (2021)
