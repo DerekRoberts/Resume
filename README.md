@@ -1,7 +1,7 @@
 # Derek Roberts
 **DevOps Specialist**
 
-Victoria, BC | [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
+[github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
 
 ## Summary
 
@@ -115,13 +115,6 @@ Independent community project: a Chainlit web app that helps BCGEU stewards find
 ## Certifications
 
 * **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
-* **Award of Achievement in Digital Analytics** — University of British Columbia / Digital Analytics Association (2014)
-* **Certified Scrum Product Owner** — Scrum Alliance (2022)
-* **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
-* **Certified Cloud Practitioner** — Amazon Web Services (2021)
-* **Terraform Associate** — HashiCorp (2021)
-* **Scrum Fundamentals** — SCRUMstudy (2021)
-* **Standard First Aid with CPR / AED Level C** — Canadian Red Cross (2019)
-* **IT Infrastructure Library Foundation v3 (ITIL)** — Axelos (2014)
-* **Workplace Hazardous Materials Information System (WHMIS)** — HRdelivers (2014)
-* **Google Analytics Individual Qualification (GAIQ)** — Google (2013)
+* **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (2022)
+* **HashiCorp Certified: Terraform Associate** — HashiCorp (2021)
+* **AWS Certified Cloud Practitioner** — Amazon Web Services (2021)
