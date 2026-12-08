@@ -2,10 +2,6 @@
 
 [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
 
-## Summary
-
-Autonomous specialist role with broad scope, defined by organizational need rather than a fixed job description — trusted to prioritize platform work, sole-developer app work, and unowned repos, as long as core services stay up.
-
 ## Experience
 
 ### BC Ministry of Water, Land and Resource Stewardship
