@@ -114,6 +114,7 @@ Independent community project: a Chainlit web app that helps BCGEU stewards find
 
 ## Certifications
 
+* **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
 * **Award of Achievement in Digital Analytics** — University of British Columbia / Digital Analytics Association (2014)
 * **Certified Scrum Product Owner** — Scrum Alliance (2022)
 * **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
