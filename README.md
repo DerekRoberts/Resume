@@ -1,7 +1,7 @@
 # Derek Roberts
 **DevOps Specialist**
 
-Victoria, BC | Derek.Roberts@gmail.com | 250-508-9422 | [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
+Victoria, BC | [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
 
 ## Summary
 
