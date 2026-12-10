@@ -7,7 +7,7 @@
 ### BC Ministry of Water, Land and Resource Stewardship
 **DevOps Specialist** | *Feb 2018 – Present*
 
-Collaborative design, development and automation for Forestry Digital Services. Continuous integration and delivery (CI/CD) with GitHub Actions, backed by Red Hat OpenShift, an enterprise-level Kubernetes container platform. Extending to Amazon Web Services (AWS) and Microsoft Azure.
+Collaborative design, development and automation for Forestry Digital Services. Continuous integration and delivery (CI/CD) with GitHub Actions, backed by Red Hat OpenShift, an enterprise-level Kubernetes container platform.
 
 **DevOps / Platform**
 
@@ -112,7 +112,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 Contributed to 100+ repositories, with 50+ as DevOps lead.
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
-* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, AWS, Azure, Terraform
+* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Nuclei, SonarCloud, Sysdig
 
