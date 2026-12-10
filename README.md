@@ -112,7 +112,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 Contributed to 100+ repositories, with 50+ as DevOps lead.
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
-* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, AWS, Azure, Terraform
+* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Nuclei, SonarCloud, Sysdig
 
