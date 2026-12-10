@@ -33,6 +33,7 @@ Collaborative design, development and automation for Forestry Digital Services. 
 
 * Project lead for [GitHub Project Automator](https://github.com/bcgov/project-automator), [Renovate Config](https://github.com/bcgov/renovate-config) and [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)
 * Provide an API-based, microservice architecture and support with custom GitHub Actions
+* Built [action-repo-reporter](https://github.com/bcgov/action-repo-reporter), a central dashboard for automated security assessments across Forest Digital Services public repositories, running deterministic scanners and collecting GitHub security alerts
 
 **Documentation and Support**
 
@@ -112,6 +113,8 @@ Contributed to 100+ repositories, with 50+ as DevOps lead.
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, AWS, Azure, Terraform
+* **Databases:** PostgreSQL/PostGIS, MongoDB
+* **Security:** OWASP ZAP, Nuclei, SonarCloud, Sysdig
 
 ## Certifications
 
