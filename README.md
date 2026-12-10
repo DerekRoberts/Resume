@@ -16,7 +16,6 @@ Collaborative design, development and automation for Forestry Digital Services. 
 * Lead development of tools to deploy open source projects with pull request (PR)-based pipelines and sandboxed development environments, including code analysis/coverage, security, unit testing, image promotion and dependency updating
 * Releases are canary-tested on a dedicated group of repositories before wide rollout
 * Ran a ministry-leading pull request-based pipeline, used in many government-promotional talks
-* [GitHub activity](https://github.com/derekroberts) in the last year: 8,000+ contributions, 2,600+ commits and 2,600+ pull requests across 100+ repositories
 
 **Full-Stack Development**
 
@@ -48,9 +47,10 @@ Represent and advise members on collective agreement rights, benefits, and workp
 
 **Vexilon**
 
-Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer; most active repository in the last year (700+ commits and pull requests). BCGEU is aware of the tool; it is not formally endorsed or adopted. Actively shared with other stewards.
+Independent community project: a Chainlit web app that helps BCGEU stewards find answers in collective agreements, statutes and steward resources, using retrieval-augmented generation (Qwen 3, FAISS) with privacy-by-design under BC PIPA, plus a Grievance Builder wizard. Sole developer. BCGEU is aware of the tool; it is not formally endorsed or adopted. Actively shared with other stewards.
 
 * [MinionTech/vexilon](https://github.com/MinionTech/vexilon)
+* [Live deployment](https://bcgeu-navigator.hf.space)
 
 ---
 
@@ -63,7 +63,7 @@ Independent community project: a Chainlit web app that helps BCGEU stewards find
 Designed and deployed a growing privacy-critical, multi-vendor, analytic network servicing 75 doctors and 225,000 patients. Led containerization, automation and recovery for server, endpoint and development stacks. Overhauled MapReduce API, introducing retroactive (point-in-time) querying. Author of the Analytic Bridge; completing parallel/in-place transition between legacy and next-gen data analytics tools.
 
 * Cut MapReduce query authoring time by 90% and database calls by 75%
-* Expanded the number of supported query types and quadrupled (4x) collected data
+* Expanded the number of supported query types and quadrupled (4x) collected data over my time at HDC
 * Built cloud and clinic-based solutions representing 35% of BC primary-care market
 * Recovered all data and ensured minimal downtime in actual disaster recovery
 * Reduced the cost of endpoint hardware 80% and distribution 90%
@@ -73,7 +73,7 @@ Designed and deployed a growing privacy-critical, multi-vendor, analytic network
 
 * Took over behind-schedule Windows 7 refresh project to finish early and under budget
 * Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments
-* Discovered and reported a record-leaking flaw in a multi-ministry system; 6-million+ documents
+* Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
 
 #### Mitochondrion Group
 **Systems Analyst / Webmaster** | *Apr 2011 – June 2011, May 2014 – Oct 2014*
@@ -107,6 +107,8 @@ Architected and deployed systems, website and infrastructure for a startup medic
 **Bachelor of Science in Mathematics and Computer Science**
 
 ## Skills
+
+Contributed to 100+ repositories, with 50+ as DevOps lead.
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, AWS, Azure, Terraform
