@@ -12,6 +12,7 @@ Collaborative design, development and automation for Forestry Digital Services. 
 **DevOps / Platform**
 
 * Built and maintain the shared GitHub Actions platform used across the BC government: [bcgov/actions](https://github.com/bcgov/actions) and [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift) — 20+ actions. The builder action alone is used by 220+ repositories ([current version](https://github.com/bcgov/actions/network/dependents?package_id=UGFja2FnZS03MTU0NjY5MTc5) and [legacy version](https://github.com/bcgov/action-builder-ghcr/network/dependents)), with 100+ repositories on Renovate via [bcgov/renovate-config](https://github.com/bcgov/renovate-config)
+* The builder action generates SBOMs (Syft, CycloneDX and SPDX) for the images it builds
 * Maintainer of the [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift) starter template, the standard starting point for OpenShift applications
 * Lead development of tools to deploy open source projects with pull request (PR)-based pipelines and sandboxed development environments, including code analysis/coverage, security, unit testing, image promotion and dependency updating
 * Releases are canary-tested on a dedicated group of repositories before wide rollout
@@ -112,9 +113,11 @@ Architected and deployed systems, website and infrastructure for a startup medic
 Contributed to 100+ repositories, with 50+ as DevOps lead.
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
-* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux
+* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, Hugging Face, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
-* **Security:** OWASP ZAP, Nuclei, SonarCloud, Sysdig
+* **Security:** OWASP ZAP, Nuclei, SonarCloud, Sysdig, Syft, gitleaks
+* **Frameworks:** Angular, NestJS, React, Express, Django
+* **Testing:** Jest, Playwright, pytest
 
 ## Certifications
 
