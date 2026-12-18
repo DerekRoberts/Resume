@@ -4,7 +4,7 @@
 
 ## Experience
 
-### BC Ministry of Water, Land and Resource Stewardship
+### BC Ministry of Citizens' Services
 **DevOps Specialist** | *Feb 2018 – Present*
 
 Development, platform engineering and automation for Forestry Digital Services, on GitHub Actions and Red Hat OpenShift (enterprise Kubernetes). Projects in this role are grouped below; most are public.
