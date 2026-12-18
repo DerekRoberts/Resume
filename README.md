@@ -9,47 +9,49 @@
 
 Development, platform engineering and automation for Forestry Digital Services, on GitHub Actions and Red Hat OpenShift (enterprise Kubernetes). Work is organized by project below; most are public.
 
-#### Shared CI/CD platform — [bcgov/actions](https://github.com/bcgov/actions) and [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift)
+#### Platform and delivery tooling
 
-* Built and maintain the consolidated GitHub Actions platform used across the BC government: 20+ actions covering build, deploy, PR validation, security scanning, notifications and cleanup
-* The builder action alone is used by 220+ repositories ([current version](https://github.com/bcgov/actions/network/dependents?package_id=UGFja2FnZS03MTU0NjY5MTc5) and [legacy version](https://github.com/bcgov/action-builder-ghcr/network/dependents)); it generates SBOMs (Syft, CycloneDX and SPDX) for the images it builds
-* Shipped v1.0.0 of both suites in December 2026, with a stability promise for supported actions; releases soak on a permanent canary group of repositories before wide rollout
+Related projects that together form the shared delivery platform for Forestry Digital Services and, increasingly, the wider BC government:
+
+* **Shared CI/CD platform** — [bcgov/actions](https://github.com/bcgov/actions) and [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift): built and maintain the consolidated GitHub Actions suites, 20+ actions covering build, deploy, PR validation, security scanning, notifications and cleanup. The builder action alone is used by 220+ repositories ([current version](https://github.com/bcgov/actions/network/dependents?package_id=UGFja2FnZS03MTU0NjY5MTc5) and [legacy version](https://github.com/bcgov/action-builder-ghcr/network/dependents)); it generates SBOMs (Syft, CycloneDX and SPDX) for the images it builds. Shipped v1.0.0 of both suites in December 2026, with a stability promise for supported actions; releases soak on a permanent canary group of repositories before wide rollout
+* **[QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)** — maintainer of the standard starter template for OpenShift applications in the BC government: full-stack starter app with PR-based pipelines, sandboxed PR environments, code analysis/coverage, security scanning, unit and end-to-end testing, image promotion and dependency updating. Ran a ministry-leading pull request-based pipeline, used in many government-promotional talks
+* **[Renovate Config](https://github.com/bcgov/renovate-config)** — project lead for the shared Mend Renovate configuration: 100+ repositories on automated dependency updating, with canary repositories on a zero-day wait and a seven-day soak for everyone else, including automerged major updates
+* **[GitHub Project Automator](https://github.com/bcgov/project-automator)** — project lead for automations that keep GitHub Projects boards current: intake of issues and pull requests, sprint stamping and status synchronization across hundreds of items
+* **[Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)** — built a central dashboard for automated security assessments across Forestry Digital Services public repositories, running deterministic scanners and collecting GitHub security alerts
 * Cut initial application deployment time from several weeks to under an hour, with automated, consistent and repeatable deployments
 
-#### [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)
+Earlier platform projects, since consolidated into the suites above or retired — still the foundation current consumers migrated from:
 
-* Maintainer of the standard starter template for OpenShift applications in the BC government: full-stack starter app with PR-based pipelines, sandboxed PR environments, code analysis/coverage, security scanning, unit and end-to-end testing, image promotion and dependency updating
-* Ran a ministry-leading pull request-based pipeline, used in many government-promotional talks
-
-#### [Renovate Config](https://github.com/bcgov/renovate-config)
-
-* Project lead for the shared Mend Renovate configuration: 100+ repositories on automated dependency updating, with canary repositories on a zero-day wait and a seven-day soak for everyone else, including automerged major updates
-
-#### [GitHub Project Automator](https://github.com/bcgov/project-automator)
-
-* Project lead for automations that keep GitHub Projects boards current: intake of issues and pull requests, sprint stamping and status synchronization across hundreds of items
-
-#### [Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)
-
-* Built a central dashboard for automated security assessments across Forestry Digital Services public repositories, running deterministic scanners and collecting GitHub security alerts
+* **Legacy standalone actions** — [action-builder-ghcr](https://github.com/bcgov/action-builder-ghcr), [action-get-pr](https://github.com/bcgov/action-get-pr) and peers: the original single-purpose actions, used by hundreds of repositories before consolidation into bcgov/actions and bcgov/actions-openshift; consumers migrated mechanically via Renovate
+* **[quickstart-openshift-helpers](https://github.com/bcgov/quickstart-openshift-helpers)** — shared reusable workflows behind the QuickStart template, now deprecated with consumers migrated to the consolidated suites
 
 #### Forestry applications (sole primary developer)
 
-End-to-end development and operations — APIs, frontends, backends, databases, pipelines — for 11 applications, several adopted after other teams stalled:
+End-to-end development and operations — APIs, frontends, backends, databases, pipelines — for 11 applications, several adopted after other teams stalled, grouped by theme:
+
+*Public-facing and operations:*
 
 * [nr-fom](https://github.com/bcgov/nr-fom) — Forestry Operations Map; handled end-to-end, including its public map, API and deployment pipeline
 * [pubcode](https://github.com/bcgov/pubcode) — public code asset management for the BC government
 * [nr-old-growth](https://github.com/bcgov/nr-old-growth) — old growth field verification
+* [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) — seed transfer mapping
+
+*Data and internal services:*
+
 * [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) — upload stage/discharge datasets, develop and optimize hydrometric rating models
 * [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info) — organics information service
 * [signature-verifier](https://github.com/bcgov/signature-verifier) — standards-based signature verification
-* [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-metabase](https://github.com/bcgov/nr-metabase), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map)
+* [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-metabase](https://github.com/bcgov/nr-metabase), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
+
+*Completed and decommissioned:*
+
+* [nr-results-exam](https://github.com/bcgov/nr-results-exam) — RESULTS exam application, since decommissioned and archived
 
 Across these: tightened security with penetration testing, static analysis, code coverage and dependency analysis; reduced attack vectors by transitioning from internal to external services and system hardening; limited breach severity with task-scoped service accounts. Recognized with the November 2023 NRIDS Spotlight Award.
 
-#### [The Equity Maturity Model](https://github.com/Equitizers/Equity-Model)
+#### Community and advisory
 
-* Subject matter expert
+* **[The Equity Maturity Model](https://github.com/Equitizers/Equity-Model)** — subject matter expert
 
 ---
 
@@ -72,7 +74,7 @@ Independent community project, sole developer: a Chainlit web app that helps BCG
 #### Health Data Coalition / Physicians Data Collaborative
 **DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
-Designed and deployed a growing privacy-critical, multi-vendor, analytic network servicing 75 doctors and 225,000 patients. Led containerization, automation and recovery for server, endpoint and development stacks.
+Related health-data projects on a growing privacy-critical, multi-vendor, analytic network servicing 75 doctors and 225,000 patients. Led containerization, automation and recovery for server, endpoint and development stacks.
 
 * **Analytic Bridge** — author; completed the parallel/in-place transition between legacy and next-gen data analytics tools
 * **MapReduce API overhaul** — introduced retroactive (point-in-time) querying; cut query authoring time by 90% and database calls by 75%; expanded supported query types and quadrupled (4x) collected data
