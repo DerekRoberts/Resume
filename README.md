@@ -66,37 +66,24 @@ Independent community project, sole developer: a Chainlit web app that helps BCG
 ### MinionTech, Inc.
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
 
-#### Health Data Coalition / Physicians Data Collaborative
+Contract projects in this role are grouped below. The most notable contracts were in health data, with the Health Data Coalition and Physicians Data Collaborative.
+
+#### Health data — Health Data Coalition / Physicians Data Collaborative
 **DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
 Related health-data projects on a growing privacy-critical, multi-vendor, analytic network servicing 75 doctors and 225,000 patients. Led containerization, automation and recovery for server, endpoint and development stacks.
 
 * **Analytic Bridge** — author; completed the parallel/in-place transition between legacy and next-gen data analytics tools
 * **MapReduce API overhaul** — introduced retroactive (point-in-time) querying; cut query authoring time by 90% and database calls by 75%; expanded supported query types and quadrupled (4x) collected data
-* Built cloud and clinic-based solutions representing 35% of BC primary-care market
-* Recovered all data and ensured minimal downtime in actual disaster recovery
-* Reduced the cost of endpoint hardware 80% and distribution 90%
+* **Clinic and cloud platform** — built cloud and clinic-based solutions representing 35% of BC primary-care market; reduced the cost of endpoint hardware 80% and distribution 90%
+* **Disaster recovery** — recovered all data and ensured minimal downtime in actual disaster recovery
 
-#### BC Ministry of Social Development and Poverty Reduction
-**Technical Lead / Packager (via Quartech Systems, Ltd.)** | *Sep 2013 – Oct 2014*
+#### Other contracts
 
-* Took over behind-schedule Windows 7 refresh project to finish early and under budget
-* Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments
-* Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
-
-#### Mitochondrion Group
-**Systems Analyst / Webmaster** | *Apr 2011 – June 2011, May 2014 – Oct 2014*
-
-Architected and deployed systems, website and infrastructure for a startup medical advertising agency.
-
-#### BC Ministry of Children and Family Development
-**Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
-
-* Packaged and remediated 24 line-of-business applications; saved $240,000 vs outsourcing
-* Packages distributed to over 30,000 workstations
-
-#### Various
-**Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
+* **BC Ministry of Social Development and Poverty Reduction — Windows 7 refresh** (Technical Lead / Packager, via Quartech Systems, Ltd.; *Sep 2013 – Oct 2014*) — took over behind-schedule refresh project to finish early and under budget; packaged and remediated 12 line-of-business applications, wrote user deployment guides and supplied software for 5 smaller deployments; discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
+* **Mitochondrion Group — startup systems and web** (Systems Analyst / Webmaster; *Apr 2011 – June 2011, May 2014 – Oct 2014*) — architected and deployed systems, website and infrastructure for a startup medical advertising agency
+* **BC Ministry of Children and Family Development — application packaging** (Packager, via TP Systems; *Sep 2008 – Aug 2009*) — packaged and remediated 24 line-of-business applications, saving $240,000 vs outsourcing; packages distributed to over 30,000 workstations
+* **Various — technical support and webmaster contracts** (*Apr 2008 – Oct 2014*)
 
 ---
 
