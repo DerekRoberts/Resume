@@ -17,6 +17,8 @@ Forestry Digital Services, on GitHub Actions and Red Hat OpenShift (enterprise K
 * **[Renovate Config](https://github.com/bcgov/renovate-config)** — stale dependencies across the estate → lead the shared Mend Renovate configuration → 100+ repositories on automated updates, canaries on a zero-day wait, seven-day soak for the rest, major updates automerged
 * **[GitHub Project Automator](https://github.com/bcgov/project-automator)** — project boards drifted from reality → lead automations for issue/PR intake, sprint stamping and status sync → boards stay current across hundreds of items
 * **[Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)** — security posture was scattered → built a central dashboard running deterministic scanners and collecting GitHub security alerts across Forestry Digital Services public repositories
+* **GitHub administration** — repository governance, CODEOWNERS, branch protection and rulesets, required status checks, code-scanning and secret/dependency scanning policies across the shared platform and application repositories since 2018
+* **AI-assisted development guardrails** — strict lint/title validation, canary-soaked releases, adversarial review for gate/workflow/data-touching changes, automated PR feedback handling; AI coding agents inside tested, reversible pipelines with human merge control
 * **Build and artifact management** — GitHub Actions and GHCR image builds with SBOM generation, image promotion/retagging between environments, npm builds in sole-developer applications; Maven-based Java builds worked on with AI assistance
 
 #### Forestry applications — sole primary developer
