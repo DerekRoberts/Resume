@@ -2,18 +2,6 @@
 
 [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
 
-## Summary
-
-Development, platform engineering, automation and training across 25+ years in corporate, freelance, health-data and government environments. Builds shared delivery platforms and the applications on them: contributed to 100+ repositories, 50+ as DevOps lead.
-
-## Core strengths
-
-* **Platform engineering** — shared CI/CD, starter templates and dependency automation used across hundreds of repositories
-* **Application delivery** — sole primary developer for 11 forestry applications, end to end: APIs, frontends, backends, databases, pipelines
-* **GitHub administration** — repository governance, CODEOWNERS, branch protection and rulesets, required checks, security-scanning policies (2018–present)
-* **AI-assisted development** — deterministic guardrails, strict validation, canary-soaked releases and adversarial review, with human merge control
-* **Security integration** — code, secret, dependency and container scanning; SBOMs; task-scoped service accounts
-
 ## Experience
 
 ### BC Ministry of Citizens' Services
