@@ -4,7 +4,7 @@
 
 ## Experience
 
-### BC Ministry of Water, Land and Resource Stewardship
+### BC Ministry of Citizens' Services
 **DevOps Specialist** | *Feb 2018 – Present*
 
 Collaborative design, development and automation for Forestry Digital Services. Continuous integration and delivery (CI/CD) with GitHub Actions, backed by Red Hat OpenShift, an enterprise-level Kubernetes container platform.
@@ -35,6 +35,14 @@ Collaborative design, development and automation for Forestry Digital Services. 
 * Project lead for [GitHub Project Automator](https://github.com/bcgov/project-automator), [Renovate Config](https://github.com/bcgov/renovate-config) and [QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)
 * Provide an API-based, microservice architecture and support with custom GitHub Actions
 * Built [action-repo-reporter](https://github.com/bcgov/action-repo-reporter), a central dashboard for automated security assessments across Forest Digital Services public repositories, running deterministic scanners and collecting GitHub security alerts
+
+
+**GitHub Administration and AI-Assisted Development**
+
+* Administer GitHub repositories and organization automation at scale (2018–present): repository governance, CODEOWNERS, branch protection and rulesets, required status checks, code-scanning gates, secret/dependency scanning policies, and reusable workflow standards across the shared platform and application repositories
+* Built deterministic guardrails for AI-assisted development: strict lint/title validation, canary-soaked releases, adversarial review standards for gate/workflow/data-touching changes, and automated PR feedback handling — AI coding agents operate inside tested, reversible pipelines with human merge control
+* Build and artifact management through GitHub Actions and GHCR: container image builds with SBOM generation, image promotion/retagging between environments, npm-based frontend/backend builds in sole-developer applications, and dependency automation via Renovate across 100+ repositories. No JFrog Artifactory or Maven-centred build administration is claimed
+* Infrastructure is OpenShift/Kubernetes-based (2018–present), including deployment automation, PR environments, and hybrid internal/external service patterns. Terraform experience is certification-level (Terraform Associate, 2021) rather than production infrastructure provisioning; no production Azure, AKS, Azure API Management, OCI, or Ansible Tower/AWX experience is claimed
 
 **Documentation and Support**
 
