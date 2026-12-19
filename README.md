@@ -48,8 +48,8 @@ Across these: tightened security with penetration testing, static analysis, code
 
 * Administer GitHub repositories and organization automation at scale (2018–present): repository governance, CODEOWNERS, branch protection and rulesets, required status checks, code-scanning gates, secret/dependency scanning policies, and reusable workflow standards across the shared platform and application repositories
 * Built deterministic guardrails for AI-assisted development: strict lint/title validation, canary-soaked releases, adversarial review standards for gate/workflow/data-touching changes, and automated PR feedback handling — AI coding agents operate inside tested, reversible pipelines with human merge control
-* Build and artifact management through GitHub Actions and GHCR: container image builds with SBOM generation, image promotion/retagging between environments, npm-based frontend/backend builds in sole-developer applications, and dependency automation via Renovate across 100+ repositories. Maven-based Java builds have been worked on with AI assistance; no Maven build administration, deep Maven expertise, or JFrog Artifactory experience is claimed
-* Infrastructure is OpenShift/Kubernetes-based (2018–present), including deployment automation, PR environments, and hybrid internal/external service patterns. Terraform experience is certification-level (Terraform Associate, 2021) rather than production infrastructure provisioning; no production Azure, AKS, Azure API Management, OCI, or Ansible Tower/AWX experience is claimed, though Azure is an area of interest
+* Build and artifact management through GitHub Actions and GHCR: container image builds with SBOM generation, image promotion/retagging between environments, npm-based frontend/backend builds in sole-developer applications, and dependency automation via Renovate across 100+ repositories. Maven-based Java builds worked on with AI assistance
+* Infrastructure is OpenShift/Kubernetes-based (2018–present), including deployment automation, PR environments, and hybrid internal/external service patterns. Terraform Associate certified (2021)
 
 #### Community and advisory
 
