@@ -22,6 +22,7 @@ Forestry Digital Services, on GitHub Actions and Red Hat OpenShift (enterprise K
 #### AI workflows and guardrails
 
 * **[Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)** — security posture was scattered → built a monthly assessment pipeline across Forestry Digital Services public repositories: deterministic scanners and GitHub security alerts, scripts compile findings and scores, citation-validated cover digest with an optional LLM path (disabled by default; invented citations are rejected), published by pull request with human merge control
+* **[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) — independent BCGEU steward product (see steward role below), sole developer: live Chainlit retrieval-augmented generation app (Qwen 3, FAISS) over collective agreements, statutes and steward resources, with structured scope/report responses (answered/partial/out/refer; citations as data), tiered suitability evaluation gates (~50 prompts; hard core gates merges, full suite nightly, TEST evaluation gates PROD promotion on Hugging Face Spaces), privacy-by-design under BC PIPA, plus a Grievance Builder wizard → shared with other stewards in early adoption; BCGEU is aware, not a formal endorsement or adoption
 * **AI-assisted development guardrails** — strict lint/title validation, canary-soaked releases, adversarial review for gate/workflow/data-touching changes, automated PR feedback handling; AI coding agents inside tested, reversible pipelines with human merge control
 
 #### Forestry applications — sole primary developer
@@ -42,7 +43,7 @@ End to end, several adopted after other teams stalled:
 
 Represent and advise members on collective agreement rights, benefits and workplace issues.
 
-* **[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) — stewards needed fast, grounded answers → sole developer of a Chainlit retrieval-augmented generation app (Qwen 3, FAISS) over collective agreements, statutes and steward resources, privacy-by-design under BC PIPA, plus a Grievance Builder wizard → actively shared with other stewards. Independent community project; BCGEU is aware, not a formal endorsement or adoption
+* **[Vexilon](https://github.com/MinionTech/vexilon)** — built and operate the steward retrieval-augmented generation product detailed under AI workflows above; actively shared with other stewards
 
 ### MinionTech, Inc.
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
