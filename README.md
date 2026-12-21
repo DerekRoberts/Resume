@@ -73,7 +73,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 
 * **Analytic Bridge** — authored the parallel/in-place transition from legacy to next-generation analytics tools
 * **MapReduce API overhaul** — introduced retroactive (point-in-time) querying, cutting query authoring time by 90% and database calls by 75%, expanding supported query types and quadrupling collected data
-* **Clinic and cloud platform** — built cloud and clinic products covering 35% of BC's family physician market, cutting endpoint hardware cost by 80% and distribution cost by 90%
+* **Clinic and cloud platform** — built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, that covered 35% of BC's family physician market, cutting endpoint hardware cost by 80% and distribution cost by 90%
 * **Disaster recovery** — recovered all data with minimal downtime in an actual disaster
 
 #### Other contracts
