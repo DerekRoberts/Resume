@@ -57,8 +57,16 @@ End to end: start new applications, turn around troubled ones and move mature on
 
 Represent and advise members on collective agreement rights, benefits and workplace issues.
 
-* **[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) — sole developer of an independent steward product: live Chainlit retrieval-augmented generation app (Qwen 3, FAISS) over collective agreements, statutes and steward resources, with structured scope/report responses (answered/partial/out/refer; citations as data), tiered suitability evaluation gates (~50 prompts; hard core gates merges, full suite nightly, TEST evaluation gates PROD promotion on Hugging Face Spaces), privacy-by-design under BC PIPA (ephemeral sessions; privacy-respecting GoatCounter analytics keeping only minimal aggregate usage data), plus a Grievance Builder wizard → shared with other stewards in early adoption; BCGEU is aware, not a formal endorsement or adoption
 * **Informal steward tech support** — online surveys, Google Groups and general technology help for stewards and members
+
+### Independent project
+**[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) | *Sole developer*
+
+Retrieval-augmented generation app that helps union stewards search collective agreements, statutes and steward resources. Independent of BCGEU; shared with other stewards in early adoption.
+
+* **Application** — Chainlit, Qwen 3 and FAISS, with structured responses, citations as data and a Grievance Builder wizard
+* **Evaluation gates** — about 50 prompts in tiers: core gates block merges, the full suite runs nightly, and TEST evaluation gates PROD promotion on Hugging Face Spaces
+* **Privacy** — ephemeral sessions and minimal, aggregate-only usage analytics
 
 ### MinionTech
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
