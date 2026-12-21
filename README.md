@@ -1,6 +1,10 @@
 # Derek Roberts
 
+**Technical Lead | Platform Engineering and Application Modernization**
+
 [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
+
+I start applications, get troubled ones back on track, and keep mature ones running. I also build the shared platform that makes all three easier.
 
 ## Experience
 
@@ -33,9 +37,9 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 * **AI-assisted development guardrails** — strict linting (actionlint, ShellCheck) and title validation, canary-soaked releases, adversarial review for gate, workflow and data changes, and human control of merges
 * **AI-era testing strategy** — AI-generated changes are treated as untrusted until tested: automated suites grow as breaks and edge cases become regression tests, and changes run in production-like pull request environments and on a permanent canary group before wide rollout
 
-#### Forestry applications — takeover and recovery
+#### Forestry applications — startup, recovery and sustainment
 
-Take over troubled applications and turn them around. Inherited many of these in poor condition, did the heavy work to repair and stabilize them, and now lead their development:
+Lead developer across the application lifecycle: start new applications, turn around troubled ones, and move mature ones into maintenance mode. Inherited many of these in poor condition and did the heavy work to repair and stabilize them:
 
 * *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map — public map, API, pipeline), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
