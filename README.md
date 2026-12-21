@@ -7,7 +7,7 @@
 ### BC Ministry of Citizens' Services, Forestry Digital Services
 **DevOps Specialist** | *Feb 2018 – Present*
 
-Develop and maintain applications, tooling and infrastructure. Automation with GitHub Actions and deployment to Red Hat OpenShift (enterprise Kubernetes). Most projects are public.
+Develop and maintain applications, tooling and infrastructure. Automation with GitHub Actions and deployment to Red Hat OpenShift (IBM enterprise Kubernetes). Most projects are public.
 
 #### Core platform
 
@@ -119,7 +119,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, Hugging Face, actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
-* **Security:** OWASP ZAP, SonarCloud, Syft, gitleaks
+* **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
 * **Testing:** Jest, Playwright, pytest
 
