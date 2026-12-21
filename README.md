@@ -87,7 +87,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 ### McCann Canada (formerly MacLaren McCann)
 **Technical Support Specialist** | *July 2001 – Apr 2008*
 
-* Led migration/rollout teams in multi-agency infrastructure consolidation, saving millions of dollars
+* Led migration/rollout teams in a multi-agency consolidation of IT departments, servers and infrastructure, saving millions of dollars
 * Introduced in-house onboarding and training for 500+ staff (BlackBerry PDAs, printers, LANs)
 * Ran two successful emergency virus containment teams, preventing significant downtime
 
