@@ -82,7 +82,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 * **Security discovery** (*during the Windows 7 refresh contract*) — discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
 * **Mitochondrion Group — startup systems and web** (Systems Analyst / Webmaster; *Apr 2011 – June 2011, May 2014 – Oct 2014*) — architected and deployed systems, website and infrastructure for a startup medical advertising agency
 * **BC Ministry of Children and Family Development — application packaging** (Packager, via TP Systems; *Sep 2008 – Aug 2009*) — packaged/remediated 24 line-of-business applications, saving $240,000 vs outsourcing; distributed to 30,000+ workstations
-* **Various** — technical support and webmaster contracts, including during full-time university studies (*Apr 2008 – Oct 2014*)
+* **Various** — technical support and webmaster contracts (*Apr 2008 – Oct 2014*)
 
 ### McCann Canada (formerly MacLaren McCann)
 **Technical Support Specialist** | *July 2001 – Apr 2008*
@@ -94,8 +94,6 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 ## Education
 
 **University of Victoria** — Bachelor of Science in Mathematics and Computer Science | *2013*
-
-Studied full time while running MinionTech.
 
 ## Skills
 
