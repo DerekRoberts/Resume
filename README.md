@@ -1,10 +1,6 @@
 # Derek Roberts
 
-**Technical Lead | Platform Engineering and Application Modernization**
-
 [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
-
-I start applications, get troubled ones back on track, and keep mature ones running. I also build the shared platform that makes all three easier.
 
 ## Experience
 
