@@ -35,11 +35,11 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 
 #### Forestry applications
 
-Current sole regular developer on eight applications, most taken over as they left active development. Work covers dependency maintenance, bug fixes and development driven by legal changes.
+Current sole regular developer on eight applications, most taken over as they left active development:
 
 * *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map — public map, API, pipeline), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
-* *Shared development:* lead developer on [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), working with other developers and a database specialist; maintain [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification) with continued help from its former owner
+* *Shared development:* [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (lead developer, private), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification)
 * *Completed:* [nr-results-exam](https://github.com/bcgov/nr-results-exam) — RESULTS exam application, since decommissioned and archived
 * *Hardening:* internal-to-external service transitions and task-scoped service accounts
 * *Recognition:* NRIDS Spotlight Award, November 2023
