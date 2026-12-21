@@ -100,7 +100,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, Hugging Face, actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
-* **Security:** OWASP ZAP, Trivy, CodeQL, Nuclei, SonarCloud, Syft, gitleaks
+* **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
 * **Testing:** Jest, Playwright, pytest
 
