@@ -14,6 +14,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 * **Shared CI/CD platform** ([bcgov/actions](https://github.com/bcgov/actions), [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift)) — fragmented, per-team pipelines → authored the standalone actions ([builder-ghcr](https://github.com/bcgov/action-builder-ghcr), [deployer-openshift](https://github.com/bcgov/action-deployer-openshift), [test-and-analyse](https://github.com/bcgov/action-test-and-analyse), [pr-description-add](https://github.com/bcgov/action-pr-description-add), [get-pr](https://github.com/bcgov/action-get-pr), [oc-runner](https://github.com/bcgov/action-oc-runner), [crunchy](https://github.com/bcgov/action-crunchy), [diff-triggers](https://github.com/bcgov/action-diff-triggers), [quickstart-openshift-helpers](https://github.com/bcgov/quickstart-openshift-helpers)) used by hundreds of repositories, then authored their consolidation into two suites with consumers migrating mechanically via Renovate → 20+ actions covering build, deploy, PR validation, security scanning, notifications and cleanup; builder used by 220+ repositories ([current](https://github.com/bcgov/actions/network/dependents?package_id=UGFja2FnZS03MTU0NjY5MTc5), [legacy](https://github.com/bcgov/action-builder-ghcr/network/dependents)), generating Syft SBOMs (CycloneDX, SPDX). Shipped v1.0.0 of both suites in December 2026 with a stability promise for supported actions and canary-soaked releases
 * **[QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)** — authored and maintain the standard BC government starter template for rapid application modernization (PR pipelines, sandboxed PR environments, analysis/coverage, security scanning, unit and end-to-end tests, image promotion, dependency updates); ministry-leading PR-based pipeline, co-presented to the DevOps Guild and at other government meetings; template pattern is portable to other clouds (Azure/AWS) — build or fork the QuickStart rather than starting pipelines from scratch; companion [quickstart-openshift-modules](https://github.com/bcgov/quickstart-openshift-modules) provides pluggable Java (Quarkus/GraalVM), Java+Oracle and Python (FastAPI) backends for the template
 * Cut teams' typical initial application deployment time from several weeks to under an hour with QuickStart, with automated, consistent and repeatable deployments
+* Addressed the shortage of DevOps Specialists by creating tooling to administer multiple projects
 * **[Renovate Config](https://github.com/bcgov/renovate-config)** — stale dependencies across the estate → lead the shared Mend Renovate configuration → [120+ repositories](https://github.com/search?q=org%3Abcgov+path%3Arenovate.json+%22bcgov%2Frenovate-config%22&type=code) on automated updates, canaries on a zero-day wait, seven-day soak for the rest, major updates automerged except database images
 
 #### Maintenance Mode
@@ -44,6 +45,7 @@ End to end: start new applications, turn around troubled ones and move mature on
 * *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map — public map, API, pipeline), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
 * *Completed:* [nr-results-exam](https://github.com/bcgov/nr-results-exam) — RESULTS exam application, since decommissioned and archived
+* *Architecture:* developed secure and extensible application architectures: APIs, frontends, backends, databases
 * *Security:* automated penetration testing, static analysis, coverage and dependency analysis; internal-to-external service transitions and hardening; task-scoped service accounts limiting breach severity. November 2023 NRIDS Spotlight Award
 
 #### Community and advisory
@@ -74,9 +76,9 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 #### BC Ministry of Social Development and Poverty Reduction
 **Technical Lead / Packager (via Quartech Systems, Ltd.)** | *Sep 2013 – Oct 2014*
 
-* Took over behind-schedule Windows 7 refresh project to finish early and under budget
-* Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments
 * Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
+* Took over a behind-schedule Windows 7 refresh and finished early and under budget
+* Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments
 
 #### Mitochondrion Group
 **Systems Analyst / Webmaster** | *Apr 2011 – June 2011, May 2014 – Oct 2014*
@@ -86,8 +88,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 #### BC Ministry of Children and Family Development
 **Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
 
-* Packaged and remediated 24 line-of-business applications; saved $240,000 vs outsourcing.
-* Packages distributed to over 30,000 workstations
+* Packaged and remediated 24 line-of-business applications for 30,000+ workstations, saving $240,000 vs outsourcing
 
 #### Various
 **Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
