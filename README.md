@@ -7,7 +7,7 @@
 ### BC Ministry of Citizens' Services
 **DevOps Specialist** | *Feb 2018 – Present*
 
-Forestry Digital Services, on GitHub Actions and Red Hat OpenShift (enterprise Kubernetes). Most projects are public.
+Forestry Digital Services — building and operating applications with GitHub Actions on Red Hat OpenShift (enterprise Kubernetes). Most projects are public.
 
 #### Core platform
 
