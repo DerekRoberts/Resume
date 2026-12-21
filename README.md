@@ -33,12 +33,13 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 * **AI-assisted development guardrails** — strict linting (actionlint, ShellCheck) and title validation, canary-soaked releases, adversarial review for gate, workflow and data changes, and human control of merges
 * **AI-era testing strategy** — AI-generated changes are treated as untrusted until tested: automated suites grow as breaks and edge cases become regression tests, and changes run in production-like pull request environments and on a permanent canary group before wide rollout
 
-#### Forestry applications — maintenance and delivery
+#### Forestry applications
 
-Maintain and deliver applications, several adopted from other teams:
+Current sole regular developer on eight applications, most taken over as they left active development. Work covers dependency maintenance, bug fixes and development driven by legal changes.
 
-* *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map — public map, API, pipeline), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
-* *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
+* *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map — public map, API, pipeline), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
+* *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
+* *Also contribute to:* [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private)
 * *Completed:* [nr-results-exam](https://github.com/bcgov/nr-results-exam) — RESULTS exam application, since decommissioned and archived
 * *Hardening:* internal-to-external service transitions and task-scoped service accounts
 * *Recognition:* NRIDS Spotlight Award, November 2023
