@@ -71,12 +71,26 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 * **Clinic and cloud platform** — built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, used in 35% of BC family physicians' offices → endpoint hardware cost down 80%, distribution cost down 90%
 * **Disaster recovery** — recovered all data with minimal downtime in an actual disaster
 
-#### Other contracts
+#### BC Ministry of Social Development and Poverty Reduction
+**Technical Lead / Packager (via Quartech Systems, Ltd.)** | *Sep 2013 – Oct 2014*
 
-* **BC Ministry of Social Development and Poverty Reduction — Windows 7 refresh** (Technical Lead / Packager, via Quartech Systems, Ltd.; *Sep 2013 – Oct 2014*) — took over a behind-schedule refresh, finished early and under budget; packaged/remediated 12 line-of-business applications, wrote deployment guides, supplied software for 5 smaller deployments; discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
-* **Mitochondrion Group — startup systems and web** (Systems Analyst / Webmaster; *Apr 2011 – June 2011, May 2014 – Oct 2014*) — architected and deployed systems, website and infrastructure for a startup medical advertising agency
-* **BC Ministry of Children and Family Development — application packaging** (Packager, via TP Systems; *Sep 2008 – Aug 2009*) — packaged/remediated 24 line-of-business applications, saving $240,000 vs outsourcing; distributed to 30,000+ workstations
-* **Various** — technical support and webmaster contracts (*Apr 2008 – Oct 2014*)
+* Took over behind-schedule Windows 7 refresh project to finish early and under budget
+* Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments
+* Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
+
+#### Mitochondrion Group
+**Systems Analyst / Webmaster** | *Apr 2011 – June 2011, May 2014 – Oct 2014*
+
+Architected and deployed systems, website and infrastructure for a startup medical advertising agency.
+
+#### BC Ministry of Children and Family Development
+**Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
+
+* Packaged and remediated 24 line-of-business applications; saved $240,000 vs outsourcing.
+* Packages distributed to over 30,000 workstations
+
+#### Various
+**Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
 
 ### McCann Canada (formerly MacLaren McCann)
 **Technical Support Specialist** | *July 2001 – Apr 2008*
