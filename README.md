@@ -17,13 +17,17 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 * **Deployment time** — QuickStart cut a team's typical initial application deployment from several weeks to under an hour, with automated, consistent and repeatable deployments
 * **GitHub administration** — administer the bcgov-nr organization, including AI credit allocations, organization-wide agent instructions, repository governance and CODEOWNERS; its contents are being transitioned out. Built rulesets, required status checks, a CodeQL gate and private vulnerability reporting into QuickStart's repository setup script
 * **[Renovate Config](https://github.com/bcgov/renovate-config)** — lead the shared Mend Renovate configuration that keeps dependencies current across [120+ repositories](https://github.com/search?q=org%3Abcgov+path%3Arenovate.json+%22bcgov%2Frenovate-config%22&type=code), with a seven-day soak and automerge that includes major updates, except database images
-* **Maintenance Mode** — built on QuickStart and Renovate to keep sustainment applications patched after active development ends, automating the majority of security and dependency updates so developers can focus on critical issues
+
+#### Maintenance Mode
+
+* **Maintenance Mode Automation** — developed a system, built into QuickStart and driven by the shared Renovate configuration, that keeps sustainment applications patched after active development ends. Automates the majority of security and dependency updates, reducing labour cost and limiting developer involvement to critical issues
 
 #### Security, delivery and support
 
 * **Security tooling and reporting** — automated penetration testing with OWASP ZAP; Trivy and CodeQL scanning, with SARIF reporting into GitHub code scanning, plus static analysis, coverage and dependency analysis across the platform and applications
 * **Certificate lifecycle** — authored [cert-keeper](https://github.com/bcgov/actions-openshift/tree/main/cert-keeper), an action that automates Let's Encrypt issuance and renewal for OpenShift Routes, and [nr-cert-monitor](https://github.com/bcgov/nr-cert-monitor), a weekly monitor that opens alert issues before production certificates expire
-* **Build and artifact management** — container images developed with Podman/Docker, built with GitHub Actions, published to GHCR with Syft SBOMs (CycloneDX, SPDX) and to Docker Hub, and promoted between environments; npm and Maven packages consumed in builds (Maven-based Java builds worked on with AI assistance); worked with JFrog Artifactory
+* **Build and artifact management** — Open Container Initiative (OCI)-compliant container images authored via Dockerfiles/Containerfiles, developed with Podman/Docker, built with GitHub Actions, published to GHCR with Syft SBOMs (CycloneDX, SPDX) and to Docker Hub, and promoted between environments; npm and Maven packages consumed in builds (Maven-based Java builds worked on with AI assistance); worked with JFrog Artifactory
+* **[nr-containers](https://github.com/bcgov/nr-containers) / [nr-metabase](https://github.com/bcgov/nr-metabase)** — supporting container platform: mirrored container images for other applications, with Metabase deployed as their reporting container
 * **Terraform / AWS (support)** — supported [nr-forests-access-management](https://github.com/bcgov/nr-forests-access-management), a Terraform-managed AWS application (CloudFront, WAF, API Gateway, Aurora, Lambda)
 * **[GitHub Project Automator](https://github.com/bcgov/project-automator)** — lead automations for issue and PR intake, sprint stamping and status sync across project boards
 
@@ -32,6 +36,7 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 * **[Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)** — built a monthly security assessment pipeline across Forestry Digital Services public repositories. Deterministic scripts scan and score; a least-privilege AI step groups findings and drafts remediation, with citation validation, token and time caps, and human review by pull request
 * **AI-assisted development guardrails** — strict linting (actionlint, ShellCheck) and title validation, canary-soaked releases, adversarial review for gate, workflow and data changes, and human control of merges
 * **AI-era testing strategy** — AI-generated changes are treated as untrusted until tested: automated suites grow as breaks and edge cases become regression tests, and changes run in production-like pull request environments and on a permanent canary group before wide rollout
+* **Agentic workflows operated (Muse, Grok Bots)** — Muse for monitoring dashboards, briefings, reporting, specifications and PR feedback follow-up; Grok Bots for automatic issue pickup. Agents draft work inside tested, reversible pipelines, with human approval of merges
 
 #### Forestry applications — startup, recovery and sustainment
 
@@ -97,7 +102,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 
 ## Skills
 
-* **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
+* **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, Hugging Face, actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
