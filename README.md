@@ -56,7 +56,7 @@ Represent and advise members on collective agreement rights, benefits and workpl
 * **[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) — sole developer of an independent steward product: live Chainlit retrieval-augmented generation app (Qwen 3, FAISS) over collective agreements, statutes and steward resources, with structured scope/report responses (answered/partial/out/refer; citations as data), tiered suitability evaluation gates (~50 prompts; hard core gates merges, full suite nightly, TEST evaluation gates PROD promotion on Hugging Face Spaces), privacy-by-design under BC PIPA (ephemeral sessions; privacy-respecting GoatCounter analytics keeping only minimal aggregate usage data), plus a Grievance Builder wizard → shared with other stewards in early adoption; BCGEU is aware, not a formal endorsement or adoption
 * **Informal steward tech support** — online surveys, Google Groups and general technology help for stewards and members
 
-### MinionTech, Inc.
+### MinionTech
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
 
 #### Health data — Health Data Coalition / Physicians Data Collaborative
