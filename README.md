@@ -15,7 +15,7 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 * **Platform consolidation** — authored the original standalone actions, including [builder-ghcr](https://github.com/bcgov/action-builder-ghcr), [deployer-openshift](https://github.com/bcgov/action-deployer-openshift) and [test-and-analyse](https://github.com/bcgov/action-test-and-analyse), then consolidated them into two suites. Released v1.0.0 of both in December 2026; consumers are migrating via Renovate
 * **[QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)** — authored and maintain a BC government starter template with sandboxed pull request environments, unit and end-to-end tests, coverage, security scanning, image promotion and dependency updates. Co-presented to the DevOps Guild and at other government meetings. Companion [modules](https://github.com/bcgov/quickstart-openshift-modules) provide pluggable Java (Quarkus/GraalVM), Java+Oracle and Python (FastAPI) backends
 * **Deployment time** — QuickStart cut a team's typical initial application deployment from several weeks to under an hour, with automated, consistent and repeatable deployments
-* **GitHub administration** — administer the bcgov-nr organization, whose contents are being transitioned out, including AI credit allocations, organization-wide agent instructions, repository governance and CODEOWNERS. Built rulesets, required status checks, a CodeQL gate and private vulnerability reporting into QuickStart's repository setup script
+* **GitHub administration** — administer the bcgov-nr organization, including AI credit allocations, organization-wide agent instructions, repository governance and CODEOWNERS; its contents are being transitioned out. Built rulesets, required status checks, a CodeQL gate and private vulnerability reporting into QuickStart's repository setup script
 * **[Renovate Config](https://github.com/bcgov/renovate-config)** — lead the shared Mend Renovate configuration that keeps dependencies current across [120+ repositories](https://github.com/search?q=org%3Abcgov+path%3Arenovate.json+%22bcgov%2Frenovate-config%22&type=code), with a seven-day soak and automerge that includes major updates, except database images
 * **Maintenance Mode** — built on QuickStart and Renovate to keep sustainment applications patched after active development ends, automating the majority of security and dependency updates so developers can focus on critical issues
 
@@ -23,7 +23,7 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 
 * **Security tooling and reporting** — automated penetration testing with OWASP ZAP; Trivy and CodeQL scanning, with SARIF reporting into GitHub code scanning, plus static analysis, coverage and dependency analysis across the platform and applications
 * **Certificate lifecycle** — authored [cert-keeper](https://github.com/bcgov/actions-openshift/tree/main/cert-keeper), an action that automates Let's Encrypt issuance and renewal for OpenShift Routes, and [nr-cert-monitor](https://github.com/bcgov/nr-cert-monitor), a weekly monitor that opens alert issues before production certificates expire
-* **Build and artifact management** — container images developed with Podman/Docker, built with GitHub Actions, published to GHCR and Docker Hub with Syft SBOMs (CycloneDX, SPDX), and promoted between environments; npm and Maven packages consumed in builds (Maven-based Java builds worked on with AI assistance); worked with JFrog Artifactory
+* **Build and artifact management** — container images developed with Podman/Docker, built with GitHub Actions, published to GHCR with Syft SBOMs (CycloneDX, SPDX) and to Docker Hub, and promoted between environments; npm and Maven packages consumed in builds (Maven-based Java builds worked on with AI assistance); worked with JFrog Artifactory
 * **Terraform / AWS (support)** — supported [nr-forests-access-management](https://github.com/bcgov/nr-forests-access-management), a Terraform-managed AWS application (CloudFront, WAF, API Gateway, Aurora, Lambda)
 * **[GitHub Project Automator](https://github.com/bcgov/project-automator)** — lead automations for issue and PR intake, sprint stamping and status sync across project boards
 
@@ -73,7 +73,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 
 * **Analytic Bridge** — authored the parallel/in-place transition from legacy to next-generation analytics tools
 * **MapReduce API overhaul** — introduced retroactive (point-in-time) querying, cutting query authoring time by 90% and database calls by 75%, expanding supported query types and quadrupling collected data
-* **Clinic and cloud platform** — built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, that covered 35% of BC's family physician market, cutting endpoint hardware cost by 80% and distribution cost by 90%
+* **Clinic and cloud platform** — built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, used in 35% of BC family physicians' offices, cutting endpoint hardware cost by 80% and distribution cost by 90%
 * **Disaster recovery** — recovered all data with minimal downtime in an actual disaster
 
 #### Other contracts
