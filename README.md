@@ -64,7 +64,7 @@ Represent and advise members on collective agreement rights, benefits and workpl
 #### Health data — Health Data Coalition / Physicians Data Collaborative
 **DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
-Privacy-critical, multi-vendor analytic network with 75 participating doctors and 225,000 patients. Led containerization, automation and recovery across server, endpoint and development stacks.
+Designed and deployed a growing, privacy-critical, multi-vendor analytic network with 75 participating doctors and 225,000 patients. Led containerization, automation and recovery across server, endpoint and development stacks.
 
 * **Analytic Bridge** — authored the parallel/in-place transition from legacy to next-generation analytics tools
 * **MapReduce API overhaul** — introduced retroactive (point-in-time) querying → query authoring time down 90%, database calls down 75%, supported query types expanded, collected data quadrupled (4x)
