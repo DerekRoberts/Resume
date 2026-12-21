@@ -102,7 +102,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 
 ## Skills
 
-* **Languages:** Bash, JavaScript/TypeScript, Node.js, Java, Python
+* **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
 * **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, Hugging Face, actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
