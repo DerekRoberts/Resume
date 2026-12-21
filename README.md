@@ -88,7 +88,8 @@ Architected and deployed systems, website and infrastructure for a startup medic
 #### BC Ministry of Children and Family Development
 **Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
 
-* Packaged and remediated 24 line-of-business applications for 30,000+ workstations, saving $240,000 vs outsourcing
+* Packaged and remediated 24 line-of-business applications, saving $240,000 vs outsourcing
+* Largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations
 
 #### Various
 **Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
