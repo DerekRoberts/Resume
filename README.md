@@ -21,7 +21,7 @@ Develop and maintain applications, tooling and infrastructure, with automation i
 
 #### Security, delivery and support
 
-* **Security tooling and reporting** — OWASP ZAP, Trivy and CodeQL scanning, with SARIF reporting into GitHub code scanning, plus static analysis, coverage and dependency analysis across the platform and applications
+* **Security tooling and reporting** — automated penetration testing with OWASP ZAP; Trivy and CodeQL scanning, with SARIF reporting into GitHub code scanning, plus static analysis, coverage and dependency analysis across the platform and applications
 * **Certificate lifecycle** — authored [cert-keeper](https://github.com/bcgov/actions-openshift/tree/main/cert-keeper), an action that automates Let's Encrypt issuance and renewal for OpenShift Routes, and [nr-cert-monitor](https://github.com/bcgov/nr-cert-monitor), a weekly monitor that opens alert issues before production certificates expire
 * **Build and artifact management** — container images developed with Podman/Docker, built with GitHub Actions, published to GHCR and Docker Hub with Syft SBOMs (CycloneDX, SPDX), and promoted between environments; npm and Maven packages consumed in builds (Maven-based Java builds worked on with AI assistance)
 * **Terraform / AWS (support)** — supported [nr-forests-access-management](https://github.com/bcgov/nr-forests-access-management), a Terraform-managed AWS application (CloudFront, WAF, API Gateway, Aurora, Lambda)
