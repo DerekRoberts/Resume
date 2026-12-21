@@ -106,8 +106,8 @@ Privacy-critical, multi-vendor analytic network serving 75 doctors and 225,000 p
 
 ## Certifications
 
-* **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (earned 2025)
-* **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (earned 2022)
-* **Supervising in the BC Public Sector** — BC Public Service Agency (earned 2022)
-* **HashiCorp Certified: Terraform Associate** — HashiCorp (earned 2021)
-* **AWS Certified Cloud Practitioner** — Amazon Web Services (earned 2021)
+* **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
+* **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (2022–2024)
+* **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
+* **HashiCorp Certified: Terraform Associate** — HashiCorp (2021–2023)
+* **AWS Certified Cloud Practitioner** — Amazon Web Services (2021–2024)
