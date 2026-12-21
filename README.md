@@ -83,8 +83,7 @@ Privacy-critical, multi-vendor analytic network with 75 participating doctors an
 
 #### Other contracts
 
-* **BC Ministry of Social Development and Poverty Reduction — Windows 7 refresh** (Technical Lead / Packager, via Quartech Systems, Ltd.; *Sep 2013 – Oct 2014*) — took over a behind-schedule refresh, finished early and under budget; packaged/remediated 12 line-of-business applications, wrote deployment guides, supplied software for 5 smaller deployments
-* **Security discovery** (*during the Windows 7 refresh contract*) — discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
+* **BC Ministry of Social Development and Poverty Reduction — Windows 7 refresh** (Technical Lead / Packager, via Quartech Systems, Ltd.; *Sep 2013 – Oct 2014*) — took over a behind-schedule refresh, finished early and under budget; packaged/remediated 12 line-of-business applications, wrote deployment guides, supplied software for 5 smaller deployments; discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system
 * **Mitochondrion Group — startup systems and web** (Systems Analyst / Webmaster; *Apr 2011 – June 2011, May 2014 – Oct 2014*) — architected and deployed systems, website and infrastructure for a startup medical advertising agency
 * **BC Ministry of Children and Family Development — application packaging** (Packager, via TP Systems; *Sep 2008 – Aug 2009*) — packaged/remediated 24 line-of-business applications, saving $240,000 vs outsourcing; distributed to 30,000+ workstations
 * **Various** — technical support and webmaster contracts (*Apr 2008 – Oct 2014*)
