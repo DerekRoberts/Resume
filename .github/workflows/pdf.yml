@@ -1,0 +1,95 @@
+name: Build Resume PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'resume.typ'
+      - 'resume.lua'
+      - '.github/workflows/pdf.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'resume.typ'
+      - 'resume.lua'
+      - '.github/workflows/pdf.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions: {}
+
+jobs:
+  build:
+    name: Build PDF
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      PANDOC_VERSION: '3.15'
+      PANDOC_SHA256: b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac
+      TYPST_VERSION: '0.15.1'
+      TYPST_SHA256: a6d077d0a95eed5a2eba715b2dae06be954f624ccbf85758a03f389ded33118c
+      OUTPUT_PDF: Derek_Roberts_Resume.pdf
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install fonts and PDF verification tools
+        run: |
+          set -euo pipefail
+          sudo apt-get update -o Acquire::http::Timeout="15" -o Acquire::Retries="3" -qq
+          sudo apt-get install -y -o Acquire::http::Timeout="15" -o Acquire::Retries="3" -qq \
+            --no-install-recommends fonts-ibm-plex fonts-noto-core poppler-utils
+
+      - name: Install Pandoc and Typst
+        run: |
+          set -euo pipefail
+          tmpdir="$(mktemp -d)"
+          trap 'rm -rf "$tmpdir"' EXIT
+
+          curl -fsSL --retry 3 --retry-delay 2 \
+            "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz" \
+            -o "${tmpdir}/pandoc.tar.gz"
+          echo "${PANDOC_SHA256}  ${tmpdir}/pandoc.tar.gz" | sha256sum -c -
+          sudo tar -xzf "${tmpdir}/pandoc.tar.gz" -C /usr/local/bin --strip-components=2 \
+            "pandoc-${PANDOC_VERSION}/bin/pandoc"
+
+          curl -fsSL --retry 3 --retry-delay 2 \
+            "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz" \
+            -o "${tmpdir}/typst.tar.xz"
+          echo "${TYPST_SHA256}  ${tmpdir}/typst.tar.xz" | sha256sum -c -
+          sudo tar -xJf "${tmpdir}/typst.tar.xz" -C /usr/local/bin --strip-components=1 \
+            "typst-x86_64-unknown-linux-musl/typst"
+
+          pandoc --version | sed -n '1p'
+          typst --version
+
+      - name: Render PDF
+        run: |
+          set -euo pipefail
+          pandoc --from=gfm --to=typst --standalone --lua-filter=resume.lua --template=resume.typ README.md -o rendered.typ
+          typst compile rendered.typ "${OUTPUT_PDF}"
+          rm -f rendered.typ
+
+      - name: Verify PDF output
+        run: |
+          set -euo pipefail
+          test -s "${OUTPUT_PDF}"
+          pdfinfo "${OUTPUT_PDF}" | tee -a "${GITHUB_STEP_SUMMARY}"
+          tmpdir="$(mktemp -d)"
+          trap 'rm -rf "$tmpdir"' EXIT
+          pdftotext "${OUTPUT_PDF}" "${tmpdir}/resume.txt"
+          grep -q "Derek Roberts" "${tmpdir}/resume.txt"
+          grep -qi "experience" "${tmpdir}/resume.txt"
+          grep -qi "education" "${tmpdir}/resume.txt"
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v7
+        with:
+          path: ${{ env.OUTPUT_PDF }}
+          archive: false
+          if-no-files-found: error
