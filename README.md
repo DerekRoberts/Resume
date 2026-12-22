@@ -1,6 +1,6 @@
 # Derek Roberts
 
-[github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
+[derek.roberts@gmail.com](mailto:derek.roberts@gmail.com) | [github.com/derekroberts](https://github.com/derekroberts) | [linkedin.com/in/derekroberts](https://www.linkedin.com/in/derekroberts/)
 
 ## Experience
 
