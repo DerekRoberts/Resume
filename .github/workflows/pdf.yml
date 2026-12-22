@@ -82,6 +82,8 @@ jobs:
           trap 'rm -rf "$tmpdir"' EXIT
           pdftotext "${OUTPUT_PDF}" "${tmpdir}/resume.txt"
           grep -q "Derek Roberts" "${tmpdir}/resume.txt"
+          grep -qi "experience" "${tmpdir}/resume.txt"
+          grep -qi "education" "${tmpdir}/resume.txt"
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v7
