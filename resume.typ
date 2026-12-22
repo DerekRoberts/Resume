@@ -49,9 +49,6 @@
   spacing: 0.58em,
 )
 
-// Keep individual bullets intact across page breaks
-#show list.item: set block(breakable: false)
-
 #show heading.where(level: 1): it => {
   block(above: 0pt, below: 0.42em, sticky: true)[
     #set text(size: 22pt, weight: "bold", fill: ink, tracking: -0.02em)
