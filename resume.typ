@@ -75,10 +75,13 @@
 
 // Structured header helpers called by resume.lua
 #let contact-line(items) = block(above: 0pt, below: 10pt, sticky: true, breakable: false)[
-  #set text(size: 8.8pt, fill: muted)
-  #items.join(text(fill: dot-color, weight: "bold")[  ·  ])
-  #v(7pt)
-  #line(length: 100%, stroke: 1.25pt + navy)
+  #stack(
+    spacing: 7pt,
+    text(size: 8.8pt, fill: muted)[
+      #items.join(text(fill: dot-color, weight: "bold")[#h(0.55em)·#h(0.55em)])
+    ],
+    line(length: 100%, stroke: 1.25pt + navy),
+  )
 ]
 
 #let role-line(title, meta) = block(above: 0pt, below: sp-role-below, sticky: true, breakable: false)[

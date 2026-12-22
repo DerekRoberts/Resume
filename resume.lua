@@ -47,6 +47,11 @@ local function format_role(inlines)
   if not pipe_idx or inlines[#inlines].t ~= "Emph" then
     return nil
   end
+  for i = pipe_idx + 1, #inlines - 1 do
+    if inlines[i].t ~= "Space" and inlines[i].t ~= "SoftBreak" then
+      return nil
+    end
+  end
   local left = {}
   for i = 1, pipe_idx - 1 do
     table.insert(left, inlines[i])
@@ -67,9 +72,9 @@ end
 local seen_h1 = false
 local expect_contact = false
 
-function Blocks(blocks)
+function Pandoc(doc)
   local out = {}
-  for _, blk in ipairs(blocks) do
+  for _, blk in ipairs(doc.blocks) do
     if blk.t == "Header" and blk.level == 1 and not seen_h1 then
       seen_h1 = true
       expect_contact = true
@@ -87,5 +92,6 @@ function Blocks(blocks)
       table.insert(out, blk)
     end
   end
-  return out
+  doc.blocks = out
+  return doc
 end
