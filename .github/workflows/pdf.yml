@@ -6,11 +6,13 @@ on:
     paths:
       - 'README.md'
       - 'resume.typ'
+      - 'resume.lua'
       - '.github/workflows/pdf.yml'
   pull_request:
     paths:
       - 'README.md'
       - 'resume.typ'
+      - 'resume.lua'
       - '.github/workflows/pdf.yml'
   workflow_dispatch:
 
@@ -69,7 +71,7 @@ jobs:
       - name: Render PDF
         run: |
           set -euo pipefail
-          pandoc --from=gfm --to=typst --standalone --template=resume.typ README.md -o rendered.typ
+          pandoc --from=gfm --to=typst --standalone --lua-filter=resume.lua --template=resume.typ README.md -o rendered.typ
           typst compile rendered.typ "${OUTPUT_PDF}"
           rm -f rendered.typ
 
