@@ -112,7 +112,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
 * **Platforms:** OpenShift/Kubernetes, GitHub Actions, Linux, AWS, Hugging Face
-* **Containerization and deployment:** Docker/Podman, GHCR (GitHub Container Registry)
+* **Containerization:** Docker/Podman, GHCR (GitHub Container Registry)
 * **Tools:** Mend Renovate, Git
 * **Linting:** actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
