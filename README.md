@@ -100,10 +100,10 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * Packaged and remediated 24 line-of-business applications, saving $240,000 vs outsourcing.
 * Largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
 
-#### Technical support
-**Part-time** | *2009 – 2013*
+#### Various
+**Technical Support Analyst / Webmaster** | *Apr 2008 – Oct 2014*
 
-Maintained the MinionTech technical support business through the move from Toronto to Victoria and while attending the University of Victoria full-time.
+Technical support and webmaster work for multiple clients, maintained part-time through the move from Toronto to Victoria and while attending the University of Victoria full-time (2009–2013).
 
 ### McCann Canada (formerly MacLaren McCann)
 **Technical Support Specialist** | *July 2001 – Apr 2008*
