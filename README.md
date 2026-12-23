@@ -86,7 +86,7 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 
 #### Various
 
-Clients included the BC Ministry of Social Development and Poverty Reduction, the BC Ministry of Children and Family Development, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
+Clients included the BC Ministry of Social Development and Poverty Reduction, the BC Ministry of Children and Family Development, Community Living BC and Quartech Systems Ltd.
 
 * Took over a behind-schedule Windows 7 refresh project and finished early while under budget.
 * Packaged and remediated 36 line-of-business applications across two clients, saving $400,000 vs outsourcing; distributed to 30,000+ workstations.
@@ -105,8 +105,7 @@ Clients included the BC Ministry of Social Development and Poverty Reduction, th
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
 * **Platforms:** OpenShift/Kubernetes, GitHub Actions, Linux, AWS, Hugging Face
 * **Containerization:** Docker/Podman, GHCR (GitHub Container Registry)
-* **Tools:** Mend Renovate, Git
-* **Linting:** actionlint, ShellCheck
+* **Dependency Management:** Mend Renovate, Mend Renovate Approve, Github Dependabot
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
