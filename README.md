@@ -105,6 +105,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * Led migration/rollout teams in multi-agency infrastructure consolidation, saving millions of dollars.
 * Introduced in-house onboarding and training for 500+ staff (BlackBerry PDAs, printers, LANs).
 * Ran two successful emergency virus containment teams, preventing significant downtime.
+* Restored $15,000 in hardware and raised over $2,000 in annual United Way fundraisers.
 
 ## Education
 
