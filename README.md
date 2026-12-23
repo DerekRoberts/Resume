@@ -45,7 +45,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 
 #### Forestry applications — full stack developer
 
-Full-stack delivery from greenfield builds and project turnarounds through handoff to maintenance mode. Several adopted after other teams started:
+Full-stack delivery from greenfield builds and project turnarounds through handoff to maintenance mode. Often take over and maintain existing projects, so coding is more often fixes than new features. Several adopted after other teams started:
 
 * *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
