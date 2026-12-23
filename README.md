@@ -69,7 +69,12 @@ Retrieval-augmented generation app that helps union stewards search collective a
 * **Evaluation gates** — About 50 prompts in tiers: core gates block merges, the full suite runs nightly, and TEST evaluation gates PROD promotion on Hugging Face Spaces.
 * **Privacy** — Ephemeral sessions and minimal, aggregate-only usage analytics.
 
-### Health Data Coalition / Physicians Data Collaborative
+### MinionTech
+**Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
+
+Selected contract work. The largest client was the Health Data Coalition / Physicians Data Collaborative.
+
+#### Health Data Coalition / Physicians Data Collaborative — largest client
 **DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
 Designed and deployed a growing, privacy-critical, multi-vendor analytic network with 75 participating doctors and 225,000 patients. Led containerization, automation and recovery across server, endpoint and development stacks.
@@ -79,10 +84,9 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 * **Clinic and cloud platform** — Built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, used in 35% of BC family physicians' offices, cutting endpoint hardware cost 80% and distribution cost 90%.
 * **Disaster recovery** — Recovered all data with minimal downtime in an actual disaster.
 
-### MinionTech
-**Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
+#### Earlier contract work
 
-Selected contract work, continuing alongside the Health Data Coalition role from 2014 to 2018. Clients included the BC Ministry of Social Development and Poverty Reduction, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
+Clients included the BC Ministry of Social Development and Poverty Reduction, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
 
 * Took over a behind-schedule Windows 7 refresh project and finished early and under budget.
 * Packaged and remediated 36 line-of-business applications across two BC ministry contracts, saving $400,000 vs outsourcing combined; largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
