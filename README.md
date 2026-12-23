@@ -61,9 +61,9 @@ Represent and advise members on collective agreement rights, benefits and workpl
 * **Informal steward tech support** — Online surveys, Google Groups and general technology help for stewards and members.
 
 ### Independent project
-**[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) | *Sole developer*
+**[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) | *Sole developer, Mar 2026 – present*
 
-Retrieval-augmented generation app that helps union stewards search collective agreements, statutes and steward resources. Independent of BCGEU; shared with other stewards in early adoption.
+Retrieval-augmented generation app that helps union stewards search collective agreements, statutes and steward resources. Independent of BCGEU and in early adoption: used informally by stewards and discussed and used in steward AI working groups. BCGEU is aware of it, but it is not a formal or endorsed union product.
 
 * **Application** — Chainlit, Gemma 4 (Hugging Face), Qwen 3 (locally) and FAISS, with structured responses, citations as data and a Grievance Builder wizard.
 * **Evaluation gates** — About 50 prompts in tiers: core gates block merges, the full suite runs nightly, and TEST evaluation gates PROD promotion on Hugging Face Spaces.
