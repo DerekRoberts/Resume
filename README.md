@@ -43,7 +43,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 * **Automated verification** — Treat AI-generated and AI-assisted changes as untrusted until tested. Test suites grow with the system, every break or edge case found in production or review becomes a regression test, and changes run in production-like pull-request environments and on a permanent canary group before wide rollout.
 * **Agentic workflows** — Operate AI agents, currently including Antigravity Automations, for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up; tool choice varies by task. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly, agents prepare checked options and draft work inside tested, isolated and sandboxed pipelines, contained outside production, and human approval/merge control stays with the maintainer.
 
-#### Forestry applications — lead developer
+#### Forestry applications — full stack developer
 
 Full-stack delivery from greenfield builds and project turnarounds through handoff to maintenance mode. Several adopted after other teams started:
 
