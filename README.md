@@ -61,7 +61,7 @@ Represent and advise members on collective agreement rights, benefits and workpl
 * **Informal steward tech support** — Online surveys, Google Groups and general technology help for stewards and members.
 
 ### Independent project
-**[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) | *Sole developer, Mar 2026 – present*
+**[Vexilon](https://github.com/MinionTech/vexilon)** ([live](https://bcgeu-navigator.hf.space)) | *Sole developer*
 
 Retrieval-augmented generation app that helps union stewards search collective agreements, statutes and steward resources. Independent of BCGEU and in early adoption: used informally by stewards and discussed and used in steward AI working groups. BCGEU is aware of it, but it is not a formal or endorsed union product.
 
