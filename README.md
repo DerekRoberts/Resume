@@ -43,9 +43,9 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 * **Automated verification** — Treat AI-generated and AI-assisted changes as untrusted until tested. Test suites grow with the system, every break or edge case found in production or review becomes a regression test, and changes run in production-like pull-request environments and on a permanent canary group before wide rollout.
 * **Agentic workflows** — Operate AI agents, currently including Antigravity Automations, for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up; tool choice varies by task. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly, agents prepare checked options and draft work inside tested, isolated and sandboxed pipelines, contained outside production, and human approval/merge control stays with the maintainer.
 
-#### Forestry applications — full stack developer
+#### Forestry applications
 
-Full-stack delivery from greenfield builds and project turnarounds through handoff to maintenance mode. Often take over and maintain existing projects, so coding is more often fixes than new features. Several adopted after other teams started:
+Full-stack delivery from greenfield builds and project turnarounds through handoff to maintenance mode:
 
 * *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
@@ -69,7 +69,7 @@ Represent and advise members on collective agreement rights, benefits and workpl
 
 Retrieval-augmented generation app that helps union stewards search collective agreements, statutes and steward resources. Independent of BCGEU; shared with other stewards in early adoption.
 
-* **Application** — Chainlit, Qwen 3 and FAISS, with structured responses, citations as data and a Grievance Builder wizard.
+* **Application** — Chainlit, Gemma 4 (Hugging Face), Qwen 3 (locally) and FAISS, with structured responses, citations as data and a Grievance Builder wizard.
 * **Evaluation gates** — About 50 prompts in tiers: core gates block merges, the full suite runs nightly, and TEST evaluation gates PROD promotion on Hugging Face Spaces.
 * **Privacy** — Ephemeral sessions and minimal, aggregate-only usage analytics.
 
