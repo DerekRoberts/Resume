@@ -136,5 +136,3 @@ Technical support and webmaster work for multiple clients.
 * **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
 * **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (2022)
 * **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
-* **HashiCorp Certified: Terraform Associate** — HashiCorp (earned 2021)
-* **AWS Certified Cloud Practitioner** — Amazon Web Services (earned 2021)
