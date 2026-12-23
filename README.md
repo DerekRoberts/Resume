@@ -69,10 +69,7 @@ Retrieval-augmented generation app that helps union stewards search collective a
 * **Evaluation gates** — About 50 prompts in tiers: core gates block merges, the full suite runs nightly, and TEST evaluation gates PROD promotion on Hugging Face Spaces.
 * **Privacy** — Ephemeral sessions and minimal, aggregate-only usage analytics.
 
-### MinionTech
-**Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
-
-#### Health data — Health Data Coalition / Physicians Data Collaborative
+### Health Data Coalition / Physicians Data Collaborative
 **DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
 Designed and deployed a growing, privacy-critical, multi-vendor analytic network with 75 participating doctors and 225,000 patients. Led containerization, automation and recovery across server, endpoint and development stacks.
@@ -82,23 +79,16 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 * **Clinic and cloud platform** — Built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, used in 35% of BC family physicians' offices, cutting endpoint hardware cost 80% and distribution cost 90%.
 * **Disaster recovery** — Recovered all data with minimal downtime in an actual disaster.
 
-#### BC Ministry of Social Development and Poverty Reduction
-**Technical Lead / Packager (via Quartech Systems, Ltd.)** | *Sep 2013 – Oct 2014*
+### MinionTech
+**Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
 
+Selected contract work, continuing alongside the Health Data Coalition role from 2014 to 2018. Clients included the BC Ministry of Social Development and Poverty Reduction, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
+
+* Took over a behind-schedule Windows 7 refresh project and finished early and under budget.
+* Packaged and remediated 36 line-of-business applications across two BC ministry contracts, saving $240,000 vs outsourcing on one; largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
 * Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system.
-* Took over a behind-schedule Windows 7 refresh and finished early and under budget.
-* Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments.
-
-#### Various
-**Systems Analyst / Webmaster** | *Apr 2008 – Oct 2014*
-
-Systems and web work for multiple clients, maintained part-time through the move from Toronto to Victoria and while attending the University of Victoria full-time (2009–2013).
-
-#### BC Ministry of Children and Family Development
-**Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
-
-* Packaged and remediated 24 line-of-business applications, saving $240,000 vs outsourcing.
-* Largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
+* Wrote user deployment guides and supplied software for 5 smaller deployments.
+* **Various clients** — Systems and web work maintained part-time through the move from Toronto to Victoria and while attending the University of Victoria full-time (2009–2013).
 
 ### McCann Canada (formerly MacLaren McCann)
 **Technical Support Specialist** | *July 2001 – Apr 2008*
