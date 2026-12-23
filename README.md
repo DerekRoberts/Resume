@@ -49,6 +49,7 @@ Full-stack delivery from greenfield builds and project turnarounds through hando
 * *Public-facing and operations:* [nr-fom](https://github.com/bcgov/nr-fom) (Forestry Operations Map), [pubcode](https://github.com/bcgov/pubcode) (public code asset management), [nr-old-growth](https://github.com/bcgov/nr-old-growth) (old growth field verification), [nr-epd-organics-info](https://github.com/bcgov/nr-epd-organics-info), [nr-seedtransfer-map](https://github.com/bcgov/nr-seedtransfer-map) (seed transfer mapping)
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
 * *Completed:* [nr-results-exam](https://github.com/bcgov/nr-results-exam) — RESULTS exam application, since decommissioned and archived
+* *AWS support:* Deployed and troubleshot an outgoing AWS project with Terraform, in a support role.
 * *Architecture:* Develop secure and extensible application architectures: APIs, frontends, backends and databases.
 * *Security:* Automated penetration testing, static analysis, coverage and dependency analysis; internal-to-external service transitions and hardening; task-scoped service accounts limiting breach severity. November 2023 NRIDS Spotlight Award.
 
@@ -110,8 +111,9 @@ Architected and deployed systems, website and infrastructure for a startup medic
 ## Skills
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
-* **Platforms:** OpenShift/Kubernetes, GitHub Actions, Linux, Hugging Face
-* **Tools:** Docker/Podman, GHCR (GitHub Container Registry), Mend Renovate, Git
+* **Platforms:** OpenShift/Kubernetes, GitHub Actions, Linux, AWS, Hugging Face
+* **Containerization and deployment:** Docker/Podman, GHCR (GitHub Container Registry)
+* **Tools:** Mend Renovate, Git
 * **Linting:** actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
