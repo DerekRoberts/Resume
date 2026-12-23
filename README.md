@@ -119,7 +119,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
 * **Testing:** Jest, Playwright, pytest
-* **AI tools:** Anthropic Claude Code, GitHub Copilot, Google Antigravity, xAI Grok
+* **AI tools:** Anthropic Claude Code, GitHub Copilot, Google Antigravity, Meta Muse, xAI Grok
 
 ## Certifications
 
