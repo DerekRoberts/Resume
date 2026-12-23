@@ -103,7 +103,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 **Technical Support Specialist** | *July 2001 – Apr 2008*
 
 * Led migration/rollout teams in multi-agency infrastructure consolidation, saving millions of dollars.
-* Introduced in-house onboarding and training for 500+ staff (BlackBerry PDAs, printers, LANs).
+* Introduced in-house onboarding and training for 500+ staff.
 * Ran two successful emergency virus containment teams, preventing significant downtime.
 * Restored $15,000 in hardware and raised over $2,000 in annual United Way fundraisers.
 
