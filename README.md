@@ -107,10 +107,6 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * Ran two successful emergency virus containment teams, preventing significant downtime.
 * Restored $15,000 in hardware and raised over $2,000 in annual United Way fundraisers.
 
-## Education
-
-**University of Victoria** — Bachelor of Science in Mathematics and Computer Science | *2013*
-
 ## Skills
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
@@ -126,3 +122,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
 * **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (2022)
 * **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
+
+## Education
+
+**University of Victoria** — Bachelor of Science in Mathematics and Computer Science | *2013*
