@@ -51,7 +51,7 @@ Full-stack delivery from greenfield builds and project turnarounds through hando
 * *Data and internal services:* [nr-hydrometric-rating-curve](https://github.com/bcgov/nr-hydrometric-rating-curve) (stage/discharge datasets, rating models), [signature-verifier](https://github.com/bcgov/signature-verifier), [nr-forest-client-commons](https://github.com/bcgov/nr-forest-client-commons), [nr-mof-db](https://github.com/bcgov-c/nr-mof-db) (private), [nr-oracle-service](https://github.com/bcgov/nr-oracle-service)
 * *Completed:* [nr-results-exam](https://github.com/bcgov/nr-results-exam) — RESULTS exam application, since decommissioned and archived
 * *Architecture:* Develop secure and extensible application architectures: APIs, frontends, backends and databases.
-* *Security:* Internal-to-external service transitions and hardening; task-scoped service accounts limiting breach severity. November 2023 NRIDS Spotlight Award.
+* *Security:* Automated penetration testing, static analysis, coverage and dependency analysis; internal-to-external service transitions and hardening; task-scoped service accounts limiting breach severity. November 2023 NRIDS Spotlight Award.
 
 #### Community and advisory
 
@@ -81,7 +81,7 @@ Retrieval-augmented generation app that helps union stewards search collective a
 
 Designed and deployed a growing, privacy-critical, multi-vendor analytic network with 75 participating doctors and 225,000 patients. Led containerization, automation and recovery across server, endpoint and development stacks.
 
-* **Analytic Bridge** — Led the parallel/in-place transition from legacy to next-generation analytics tools.
+* **Analytic Bridge** — Authored the parallel/in-place transition from legacy to next-generation analytics tools.
 * **MapReduce API overhaul** — Introduced retroactive (point-in-time) querying, cutting query authoring time 90% and database calls 75%, expanding supported query types and quadrupling collected data (4x).
 * **Clinic and cloud platform** — Built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, used in 35% of BC family physicians' offices, cutting endpoint hardware cost 80% and distribution cost 90%.
 * **Disaster recovery** — Recovered all data with minimal downtime in an actual disaster.
