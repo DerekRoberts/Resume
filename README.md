@@ -84,14 +84,13 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 * **Clinic and cloud platform** — Built cloud and clinic solutions for electronic medical record products, including OSCAR and Osler, used in 35% of BC family physicians' offices, cutting endpoint hardware cost 80% and distribution cost 90%.
 * **Disaster recovery** — Recovered all data with minimal downtime in an actual disaster.
 
-#### Earlier contract work
+#### Various
 
-Clients included the BC Ministry of Social Development and Poverty Reduction, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
+Clients included the BC Ministry of Social Development and Poverty Reduction, the BC Ministry of Children and Family Development, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
 
-* Took over a behind-schedule Windows 7 refresh project and finished early and under budget.
-* Packaged and remediated 36 line-of-business applications across two BC ministry contracts, saving $400,000 vs outsourcing combined; largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
+* Took over a behind-schedule Windows 7 refresh project and finished early while under budget.
+* Packaged and remediated 36 line-of-business applications across two clients, saving $400,000 vs outsourcing; distributed to 30,000+ workstations.
 * Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system.
-* **Various clients** — Systems and web work maintained part-time through the move from Toronto to Victoria and while attending the University of Victoria full-time (2009–2013).
 
 ### McCann Canada (formerly MacLaren McCann)
 **Technical Support Specialist** | *July 2001 – Apr 2008*
