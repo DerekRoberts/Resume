@@ -91,7 +91,6 @@ Clients included the BC Ministry of Social Development and Poverty Reduction, Qu
 * Took over a behind-schedule Windows 7 refresh project and finished early and under budget.
 * Packaged and remediated 36 line-of-business applications across two BC ministry contracts, saving $400,000 vs outsourcing combined; largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
 * Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system.
-* Wrote user deployment guides and supplied software for 5 smaller deployments.
 * **Various clients** — Systems and web work maintained part-time through the move from Toronto to Victoria and while attending the University of Victoria full-time (2009–2013).
 
 ### McCann Canada (formerly MacLaren McCann)
