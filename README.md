@@ -38,7 +38,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 
 * **[Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)** — Built a monthly security assessment pipeline across Forestry Digital Services public repositories. Deterministic scanners and GitHub security alerts feed scripts that compile findings and scores.
 * An optional, bounded, least-privilege agentic triage step (off by default) can group findings and draft remediation for human review. It is citation-validated (invented or uncited claims are rejected), token- and deadline-capped, and published by pull request with human merge control; deterministic scoring keeps authority.
-* **AI-assisted development guardrails** — Strict lint (actionlint, ShellCheck) and title validation, canary-soaked releases, adversarial review for gate/workflow/data-touching changes and automated PR feedback handling. AI coding agents work inside tested, isolated and sandboxed pipelines, contained outside production, with human merge control.
+* **AI-assisted development guardrails** — Strict lint (actionlint, ShellCheck) and title validation, canary-soaked releases, AI code review with GitHub Copilot, CodeRabbit and KiloCode, adversarial review by a different model for gate, workflow and data-touching changes, and automated PR feedback handling. AI coding agents work inside tested, isolated and sandboxed pipelines, contained outside production, with human merge control.
 * **Automated verification** — Treat AI-generated and AI-assisted changes as untrusted until tested. Test suites grow with the system, every break or edge case found in production or review becomes a regression test, and changes run in production-like pull-request environments and on a permanent canary group before wide rollout.
 * **Agentic workflows** — Operate AI agents for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly, while agents prepare checked options and draft work for human approval.
 
@@ -120,6 +120,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
 * **Testing:** Jest, Playwright, pytest
 * **AI tools:** Anthropic Claude Code, GitHub Copilot, Google Antigravity, Meta Muse, xAI Grok
+* **AI review:** GitHub Copilot, CodeRabbit, KiloCode
 
 ## Certifications
 
