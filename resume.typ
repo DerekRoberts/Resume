@@ -60,7 +60,8 @@
 )
 
 #set list(
-  marker: text(fill: navy, size: 7pt)[•],
+  // 8pt minimum: smaller markers extract out of reading order in pdftotext
+  marker: text(fill: navy, size: 8pt)[•],
   body-indent: 0.6em,
   indent: 0.15em,
   spacing: sp-item,
