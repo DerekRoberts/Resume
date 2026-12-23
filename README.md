@@ -72,9 +72,9 @@ Retrieval-augmented generation app that helps union stewards search collective a
 ### MinionTech
 **Full Stack Contractor / Owner** | *Apr 2008 – Apr 2018*
 
-Selected contract work. The largest client was the Health Data Coalition / Physicians Data Collaborative.
+Selected contract work includes:
 
-#### Health Data Coalition / Physicians Data Collaborative — largest client
+#### Health Data Coalition / Physicians Data Collaborative
 **DevOps / Systems Analyst** | *Oct 2014 – Apr 2018*
 
 Designed and deployed a growing, privacy-critical, multi-vendor analytic network with 75 participating doctors and 225,000 patients. Led containerization, automation and recovery across server, endpoint and development stacks.
