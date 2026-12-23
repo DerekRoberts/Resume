@@ -16,7 +16,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 * **[QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)** — Created and maintain the standard BC government starter template for rapid application modernization: PR pipelines, sandboxed PR environments, analysis and coverage, security scanning, unit and end-to-end tests, image promotion and dependency updates. The template pattern is portable to other clouds (Azure/AWS). Teams consume the template rather than starting apps and pipelines from scratch.
 * **[quickstart-openshift-modules](https://github.com/bcgov/quickstart-openshift-modules)** — Companion modules providing pluggable Java (Quarkus/GraalVM), Java+Oracle and Python (FastAPI) backends for QuickStart.
 * Cut teams' typical initial application deployment time from several weeks to under an hour with QuickStart, through automated, consistent and repeatable deployments.
-* Built tooling to administer multiple projects with a small DevOps team.
+* Built tooling to administer multiple projects with minimal DevOps resources.
 * **[Renovate Config](https://github.com/bcgov/renovate-config)** — Lead the shared Mend Renovate configuration keeping [120+ repositories](https://github.com/search?q=org%3Abcgov+path%3Arenovate.json+%22bcgov%2Frenovate-config%22&type=code) on automated updates: canaries on a zero-day wait, a seven-day soak for the rest, and major updates automerged except database images.
 
 #### Maintenance Mode
