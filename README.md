@@ -40,7 +40,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 * An optional, bounded, least-privilege agentic triage step (off by default) can group findings and draft remediation for human review. It is citation-validated (invented or uncited claims are rejected), token- and deadline-capped, and published by pull request with human merge control; deterministic scoring keeps authority.
 * **AI-assisted development guardrails** — Strict lint (actionlint, ShellCheck) and title validation, canary-soaked releases, adversarial review for gate/workflow/data-touching changes and automated PR feedback handling. AI coding agents work inside tested, isolated and sandboxed pipelines, contained outside production, with human merge control.
 * **Automated verification** — Treat AI-generated and AI-assisted changes as untrusted until tested. Test suites grow with the system, every break or edge case found in production or review becomes a regression test, and changes run in production-like pull-request environments and on a permanent canary group before wide rollout.
-* **Agentic workflows** — Operate AI agents, currently including Claude Code, GitHub Copilot and Antigravity Automations, for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly, while agents prepare checked options and draft work for human approval.
+* **Agentic workflows** — Operate AI agents for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly, while agents prepare checked options and draft work for human approval.
 
 #### Forestry applications
 
@@ -118,7 +118,7 @@ Architected and deployed systems, website and infrastructure for a startup medic
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
 * **Testing:** Jest, Playwright, pytest
-* **AI tools:** Claude Code, GitHub Copilot, Antigravity Automations
+* **AI tools:** Anthropic Claude Code, GitHub Copilot, Google Antigravity, xAI Grok
 
 ## Certifications
 
