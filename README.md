@@ -89,11 +89,6 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 * Took over a behind-schedule Windows 7 refresh and finished early and under budget.
 * Packaged and remediated 12 line-of-business applications; wrote user deployment guides and supplied software for 5 smaller deployments.
 
-#### Mitochondrion Group
-**Systems Analyst / Webmaster** | *Apr 2011 – June 2011, May 2014 – Oct 2014*
-
-Architected and deployed systems, website and infrastructure for a startup medical advertising agency.
-
 #### BC Ministry of Children and Family Development
 **Packager (via TP Systems)** | *Sep 2008 – Aug 2009*
 
