@@ -110,7 +110,8 @@ Architected and deployed systems, website and infrastructure for a startup medic
 ## Skills
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
-* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, GHCR, Mend Renovate, Git, Linux, Hugging Face
+* **Platforms:** OpenShift/Kubernetes, GitHub Actions, Linux, Hugging Face
+* **Tools:** Docker/Podman, GHCR (GitHub Container Registry), Mend Renovate, Git
 * **Linting:** actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
