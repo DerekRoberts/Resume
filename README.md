@@ -85,7 +85,7 @@ Designed and deployed a growing, privacy-critical, multi-vendor analytic network
 Selected contract work, continuing alongside the Health Data Coalition role from 2014 to 2018. Clients included the BC Ministry of Social Development and Poverty Reduction, Quartech Systems Ltd., Community Living BC and the BC Ministry of Children and Family Development.
 
 * Took over a behind-schedule Windows 7 refresh project and finished early and under budget.
-* Packaged and remediated 36 line-of-business applications across two BC ministry contracts, saving $240,000 vs outsourcing on one; largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
+* Packaged and remediated 36 line-of-business applications across two BC ministry contracts, saving $400,000 vs outsourcing across both contracts; largest packages, such as Adobe Acrobat Reader, distributed to 30,000+ workstations.
 * Discovered and reported a record-leaking flaw exposing 6-million+ documents in a multi-ministry system.
 * Wrote user deployment guides and supplied software for 5 smaller deployments.
 * **Various clients** — Systems and web work maintained part-time through the move from Toronto to Victoria and while attending the University of Victoria full-time (2009–2013).
