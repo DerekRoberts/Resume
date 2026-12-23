@@ -53,10 +53,6 @@ Full-stack delivery from greenfield builds and project turnarounds through hando
 * *Architecture:* Develop secure and extensible application architectures: APIs, frontends, backends and databases.
 * *Security:* Automated penetration testing, static analysis, coverage and dependency analysis; internal-to-external service transitions and hardening; task-scoped service accounts limiting breach severity. November 2023 NRIDS Spotlight Award.
 
-#### Community and advisory
-
-* **[The Equity Maturity Model](https://github.com/Equitizers/Equity-Model)** — Subject matter expert.
-
 ### BC General Employees' Union (BCGEU)
 **Shop Steward** | *Dec 2025 – Present*
 
