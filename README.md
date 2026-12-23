@@ -32,7 +32,7 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 * Author Open Container Initiative (OCI)-compliant container images via Dockerfiles/Containerfiles, developed with Podman/Docker and deployed to OpenShift. Consume npm and Maven packages in builds. Moved teams from JFrog Artifactory to GHCR (GitHub Container Registry) for container images.
 * **[nr-containers](https://github.com/bcgov/nr-containers) / [nr-metabase](https://github.com/bcgov/nr-metabase)** — Maintain imported/mirrored container images for other applications and deploy Metabase for application reporting.
 * **Security tooling and reporting** — OWASP ZAP scanning, Trivy container/dependency scanning, CodeQL analysis and SARIF reporting into GitHub code scanning across the platform and applications.
-* **Certificate lifecycle** — Built [cert-keeper](https://github.com/bcgov/actions-openshift/tree/main/cert-keeper) to automate Let's Encrypt issuance and renewal for OpenShift Routes, eliminating manual tickets and paid certificates as lifetimes shrink toward 47 days.
+* **Certificate lifecycle** — Built [cert-keeper](https://github.com/bcgov/actions-openshift/tree/main/cert-keeper) to automate certificate issuance and renewal for OpenShift Routes, supporting SwissSign (the BC government official choice) and self-requested Let's Encrypt certificates, eliminating manual tickets as lifetimes shrink toward 47 days.
 * **[nr-cert-monitor](https://github.com/bcgov/nr-cert-monitor)** — Declarative weekly monitor that checks Natural Resources production vanity URLs via TLS handshakes and opens or updates idempotent alert issues before expiry.
 
 #### AI workflows and guardrails
