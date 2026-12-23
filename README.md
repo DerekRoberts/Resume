@@ -13,11 +13,11 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 
 * **Shared CI/CD platform** ([bcgov/actions](https://github.com/bcgov/actions), [bcgov/actions-openshift](https://github.com/bcgov/actions-openshift)) — Built the standalone actions ([builder-ghcr](https://github.com/bcgov/action-builder-ghcr), [deployer-openshift](https://github.com/bcgov/action-deployer-openshift), [test-and-analyse](https://github.com/bcgov/action-test-and-analyse), [pr-description-add](https://github.com/bcgov/action-pr-description-add), [get-pr](https://github.com/bcgov/action-get-pr), [oc-runner](https://github.com/bcgov/action-oc-runner), [crunchy](https://github.com/bcgov/action-crunchy), [diff-triggers](https://github.com/bcgov/action-diff-triggers), [quickstart-openshift-helpers](https://github.com/bcgov/quickstart-openshift-helpers)) used by hundreds of repositories, then consolidated them into two suites. Consumers migrate systematically via Renovate.
 * The suites provide 20+ actions for build, deploy, PR validation, security scanning, notifications and cleanup. The builder is used by 220+ repositories ([current](https://github.com/bcgov/actions/network/dependents?package_id=UGFja2FnZS03MTU0NjY5MTc5), [legacy](https://github.com/bcgov/action-builder-ghcr/network/dependents)) and generates Syft SBOMs (CycloneDX, SPDX). Shipped v1.0.0 of both suites in December 2026, with a stability promise for supported actions and canary-soaked releases.
-* **[QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)** — Created and maintain the standard BC government starter template for rapid application modernization, revolving around a PR-based GHCR pipeline that promotes images from PR environments through TEST to PROD. Includes sandboxed PR environments, analysis and coverage, security scanning, unit and end-to-end tests and dependency updates. The template pattern is portable to other clouds (Azure/AWS). Teams consume the template rather than starting apps and pipelines from scratch.
+* **[QuickStart for OpenShift](https://github.com/bcgov/quickstart-openshift)** — Created and maintain the standard BC government starter template for rapid application modernization. It revolves around a PR-based GHCR pipeline that promotes images from PR environments through TEST to PROD. Includes sandboxed PR environments, analysis and coverage, security scanning, unit and end-to-end tests and dependency updates. The pattern is designed to be portable to other Kubernetes platforms, including Azure/AWS. Teams consume the template rather than starting apps and pipelines from scratch.
 * **[quickstart-openshift-modules](https://github.com/bcgov/quickstart-openshift-modules)** — Companion modules providing pluggable Java (Quarkus/GraalVM), Java+Oracle and Python (FastAPI) backends for QuickStart.
 * Cut teams' typical initial application deployment time from several weeks to under an hour with QuickStart, through automated, consistent and repeatable deployments.
 * Built tooling to administer multiple projects with minimal DevOps resources.
-* **[Renovate Config](https://github.com/bcgov/renovate-config)** — Lead the shared Mend Renovate configuration keeping [120+ repositories](https://github.com/search?q=org%3Abcgov+path%3Arenovate.json+%22bcgov%2Frenovate-config%22&type=code) on automated updates: canaries on a zero-day wait, a seven-day soak for the rest, and major updates automerged except database images.
+* **[Renovate Config](https://github.com/bcgov/renovate-config)** — Lead the shared Mend Renovate configuration keeping [120+ repositories](https://github.com/search?q=org%3Abcgov+path%3Arenovate.json+%22bcgov%2Frenovate-config%22&type=code) on automated updates: canaries on a zero-day wait, a seven-day soak for the rest, and major updates auto-merged except database images.
 
 #### Maintenance Mode
 
@@ -25,11 +25,11 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 
 #### Supporting platform and delivery tooling
 
-* **[GitHub Project Automator](https://github.com/bcgov/project-automator)** — Lead automations for issue/PR intake, sprint stamping and status sync, keeping project boards current across hundreds of items.
-* **GitHub administration** — Administer the bcgov-nr organization, including AI credit allocations and organization-wide agent instructions. Set repository governance and CODEOWNERS standards.
+* **[GitHub Project Automator](https://github.com/bcgov/project-automator)** — Lead automation for issue/PR intake, sprint stamping and status sync, keeping project boards current across hundreds of items.
+* **GitHub administration** — Administered the former bcgov-nr organization, including AI credit allocations and organization-wide agent instructions, and set repository governance and CODEOWNERS standards.
 * QuickStart's `setup-github.sh` applies branch protection, the main ruleset (required status checks, CodeQL gate, private vulnerability reporting) and security policies to each new repository.
 * **Build and artifact management** — GitHub Actions and GHCR image builds with SBOM generation and image promotion/retagging between environments. Extensive Docker Hub container publishing.
-* Author Open Container Initiative (OCI)-compliant container images via Dockerfiles/Containerfiles, developed with Podman/Docker and deployed to OpenShift. Consume npm and Maven packages in builds. Moved teams from JFrog Artifactory to GHCR (GitHub Container Registry) for container images.
+* Build Open Container Initiative (OCI)-compliant container images via Dockerfiles/Containerfiles, developed with Podman/Docker and deployed to OpenShift. Consume npm and Maven packages in builds. Moved teams from JFrog Artifactory to GHCR (GitHub Container Registry) for container images.
 * **[nr-containers](https://github.com/bcgov/nr-containers) / [nr-metabase](https://github.com/bcgov/nr-metabase)** — Maintain imported/mirrored container images for other applications and deploy Metabase for application reporting.
 * **Security tooling and reporting** — OWASP ZAP scanning, Trivy container/dependency scanning, CodeQL analysis and SARIF reporting into GitHub code scanning across the platform and applications.
 * **Certificate lifecycle** — Built [cert-keeper](https://github.com/bcgov/actions-openshift/tree/main/cert-keeper) to automate certificate issuance and renewal for OpenShift Routes, supporting SwissSign (the BC government official choice) and self-requested Let's Encrypt certificates, eliminating manual tickets as lifetimes shrink toward 47 days.
@@ -38,10 +38,10 @@ Develop and maintain applications, tooling and infrastructure. Automation with G
 #### AI workflows and guardrails
 
 * **[Action Repo Reporter](https://github.com/bcgov/action-repo-reporter)** — Built a monthly security assessment pipeline across Forestry Digital Services public repositories. Deterministic scanners and GitHub security alerts feed scripts that compile findings and scores.
-* A bounded, least-privilege agentic triage step groups findings and drafts remediation for human review. It is citation-validated (invented or uncited claims are rejected), token- and deadline-capped, and published by pull request with human merge control; deterministic scoring keeps authority.
+* An optional, bounded, least-privilege agentic triage step (off by default) can group findings and draft remediation for human review. It is citation-validated (invented or uncited claims are rejected), token- and deadline-capped, and published by pull request with human merge control; deterministic scoring keeps authority.
 * **AI-assisted development guardrails** — Strict lint (actionlint, ShellCheck) and title validation, canary-soaked releases, adversarial review for gate/workflow/data-touching changes and automated PR feedback handling. AI coding agents work inside tested, isolated and sandboxed pipelines, contained outside production, with human merge control.
 * **Automated verification** — Treat AI-generated and AI-assisted changes as untrusted until tested. Test suites grow with the system, every break or edge case found in production or review becomes a regression test, and changes run in production-like pull-request environments and on a permanent canary group before wide rollout.
-* **Agentic workflows** — Operate AI agents, currently including Antigravity Automations, for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up; tool choice varies by task. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly, agents prepare checked options and draft work inside tested, isolated and sandboxed pipelines, contained outside production, and human approval/merge control stays with the maintainer.
+* **Agentic workflows** — Operate AI agents, currently including Antigravity Automations, for orchestration and judgment across monitoring, briefings, reporting, specifications, issue pickup and PR feedback follow-up; tool choice varies by task. Deterministic scripts handle repeatable checks and comparisons against known state affordably and reproducibly. Agents prepare checked options and draft work in tested, isolated and sandboxed pipelines, contained outside production, with human approval and merge control.
 
 #### Forestry applications
 
@@ -125,7 +125,7 @@ Technical support and webmaster work for multiple clients.
 ## Skills
 
 * **Languages:** Bash, JavaScript/TypeScript, Node.js, Python
-* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, Git, Linux, Hugging Face, actionlint, ShellCheck
+* **Platforms and tools:** OpenShift/Kubernetes, Docker/Podman, GitHub Actions, GHCR, Mend Renovate, Git, Linux, Hugging Face, actionlint, ShellCheck
 * **Databases:** PostgreSQL/PostGIS, MongoDB
 * **Security:** OWASP ZAP, Trivy, CodeQL, SonarCloud, Syft, gitleaks
 * **Frameworks supported:** Angular, NestJS, React, Express, Django
@@ -136,5 +136,5 @@ Technical support and webmaster work for multiple clients.
 * **Navigating AI: A Practical Guide for Public Servants** — Institute of Public Administration of Canada (2025)
 * **Certified Scrum Product Owner (CSPO)** — Scrum Alliance (2022)
 * **Supervising in the BC Public Sector** — BC Public Service Agency (2022)
-* **HashiCorp Certified: Terraform Associate** — HashiCorp (2021)
-* **AWS Certified Cloud Practitioner** — Amazon Web Services (2021)
+* **HashiCorp Certified: Terraform Associate** — HashiCorp (earned 2021)
+* **AWS Certified Cloud Practitioner** — Amazon Web Services (earned 2021)
